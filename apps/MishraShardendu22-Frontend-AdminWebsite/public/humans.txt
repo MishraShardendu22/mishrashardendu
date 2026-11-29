@@ -1,6 +1,6 @@
 /* TEAM */
 Developer: Shardendu Mishra
-Site: https://mishrashardendu22.is-a.dev
+Site: https://mishrashardendu22.dev
 Twitter: @Shardendu_M
 GitHub: MishraShardendu22
 Location: Bangalore, India

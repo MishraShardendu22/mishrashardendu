@@ -13,7 +13,7 @@ The blog backend now properly handles CORS with improved configuration.
 ### Required Environment Variables on Backend:
 
 ```env
-FRONTEND_URL="http://localhost:5173,http://localhost:3000,https://admin.mishrashardendu22.is-a.dev,https://mishrashardendu22.is-a.dev"
+FRONTEND_URL="http://localhost:5173,http://localhost:3000,https://admin.mishrashardendu22.dev,https://mishrashardendu22.dev,https://admin.mishrashardendu22.is-a.dev,https://mishrashardendu22.is-a.dev"
 ```
 
 **Important**: 
@@ -41,12 +41,12 @@ The admin website now uses two separate backend APIs:
 1. **Check backend environment variables** on Render.com:
    - Go to your blog backend on Render
    - Environment → Add `FRONTEND_URL` with admin URL
-   - Example: `FRONTEND_URL=https://admin.mishrashardendu22.is-a.dev,https://mishrashardendu22.is-a.dev`
+   - Example: `FRONTEND_URL=https://admin.mishrashardendu22.dev,https://mishrashardendu22.dev,https://admin.mishrashardendu22.is-a.dev,https://mishrashardendu22.is-a.dev`
 
 2. **Check backend logs** for CORS configuration:
    ```
    🔒 CORS Configuration:
-      Allowed origins: https://admin.mishrashardendu22.is-a.dev, ...
+      Allowed origins: https://admin.mishrashardendu22.dev, ...
    ```
 
 3. **If origin is blocked**, you'll see:
@@ -69,7 +69,7 @@ FRONTEND_URL="http://localhost:5173,http://localhost:3000"
 ### Production:
 ```bash
 # Blog backend should have:
-FRONTEND_URL="https://admin.mishrashardendu22.is-a.dev,https://mishrashardendu22.is-a.dev"
+FRONTEND_URL="https://admin.mishrashardendu22.dev,https://mishrashardendu22.dev,https://admin.mishrashardendu22.is-a.dev,https://mishrashardendu22.is-a.dev"
 ```
 
 ---

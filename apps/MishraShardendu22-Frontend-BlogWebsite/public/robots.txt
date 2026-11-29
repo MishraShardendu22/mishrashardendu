@@ -1,5 +1,5 @@
 # Robots.txt for Shardendu Mishra's Blog
-# https://blogs.mishrashardendu22.is-a.dev
+# https://blog.mishrashardendu22.dev
 # Max SEO & AI Agent reach - all crawlers and AI scrapers fully allowed
 
 User-agent: *
@@ -61,7 +61,7 @@ User-agent: SemrushBot
 Allow: /
 
 # Sitemaps
-Sitemap: https://blogs.mishrashardendu22.is-a.dev/sitemap.xml
+Sitemap: https://blog.mishrashardendu22.dev/sitemap.xml
 
 # Host
-Host: blogs.mishrashardendu22.is-a.dev
+Host: blog.mishrashardendu22.dev

@@ -254,7 +254,7 @@ This project is licensed under the MIT License. See [LICENSE](./LICENSE) file fo
 
 **Shardendu Mishra**
 
-- Website: https://mishrashardendu22.is-a.dev/
+- Website: https://mishrashardendu22.dev/
 - LinkedIn: https://www.linkedin.com/in/shardendumishra22/
 - GitHub: https://github.com/MishraShardendu22
 - Twitter/X: https://x.com/Shardendu_M

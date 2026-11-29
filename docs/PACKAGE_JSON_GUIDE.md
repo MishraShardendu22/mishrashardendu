@@ -15,7 +15,7 @@ Every package in the monorepo should include the following metadata for optimal 
     "email": "mishrashardendu22@gmail.com",
     "url": "https://github.com/MishraShardendu22"
   },
-  "homepage": "https://mishrashardendu22.is-a.dev/",
+  "homepage": "https://mishrashardendu22.dev/",
   "repository": {
     "type": "git",
     "url": "https://github.com/MishraShardendu22/repository-name.git"
@@ -40,7 +40,7 @@ Every package in the monorepo should include the following metadata for optimal 
     }
   ],
   "social": {
-    "website": "https://mishrashardendu22.is-a.dev/",
+    "website": "https://mishrashardendu22.dev/",
     "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
     "github": "https://github.com/MishraShardendu22",
     "twitter": "https://x.com/Shardendu_M",
@@ -77,7 +77,7 @@ Every package in the monorepo should include the following metadata for optimal 
     "email": "mishrashardendu22@gmail.com",
     "url": "https://github.com/MishraShardendu22"
   },
-  "homepage": "https://mishrashardendu22.is-a.dev/",
+  "homepage": "https://mishrashardendu22.dev/",
   "repository": {
     "type": "git",
     "url": "https://github.com/MishraShardendu22/MishraShardendu.git"
@@ -98,7 +98,7 @@ Every package in the monorepo should include the following metadata for optimal 
     "open source"
   ],
   "social": {
-    "website": "https://mishrashardendu22.is-a.dev/",
+    "website": "https://mishrashardendu22.dev/",
     "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
     "github": "https://github.com/MishraShardendu22",
     "twitter": "https://x.com/Shardendu_M",
@@ -123,7 +123,7 @@ Every package in the monorepo should include the following metadata for optimal 
     "email": "mishrashardendu22@gmail.com",
     "url": "https://github.com/MishraShardendu22"
   },
-  "homepage": "https://mishrashardendu22.is-a.dev/blog",
+  "homepage": "https://blog.mishrashardendu22.dev",
   "repository": {
     "type": "git",
     "url": "https://github.com/MishraShardendu22/MishraShardendu.git"
@@ -144,7 +144,7 @@ Every package in the monorepo should include the following metadata for optimal 
     "typescript"
   ],
   "social": {
-    "website": "https://mishrashardendu22.is-a.dev/blog",
+    "website": "https://blog.mishrashardendu22.dev",
     "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
     "github": "https://github.com/MishraShardendu22",
     "twitter": "https://x.com/Shardendu_M",
@@ -226,7 +226,7 @@ The social field is a custom addition that helps with documentation and profile 
 
 ```json
 "social": {
-  "website": "https://mishrashardendu22.is-a.dev/",
+  "website": "https://mishrashardendu22.dev/",
   "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
   "github": "https://github.com/MishraShardendu22",
   "twitter": "https://x.com/Shardendu_M",

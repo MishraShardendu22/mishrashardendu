@@ -46,21 +46,21 @@
       "name": "Main Portfolio",
       "short_name": "Portfolio",
       "description": "View main portfolio website",
-      "url": "https://mishrashardendu22.is-a.dev",
+      "url": "https://mishrashardendu22.dev",
       "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Blog",
       "short_name": "Blog",
       "description": "Read technical articles and insights",
-      "url": "https://mishrashardendu22.is-a.dev/blog",
+      "url": "https://blog.mishrashardendu22.dev",
       "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
     },
     {
       "name": "Admin Dashboard",
       "short_name": "Admin",
       "description": "Access admin dashboard",
-      "url": "https://mishrashardendu22.is-a.dev/admin",
+      "url": "https://admin.mishrashardendu22.dev",
       "icons": [{ "src": "/icons/icon-192.png", "sizes": "192x192" }]
     }
   ]

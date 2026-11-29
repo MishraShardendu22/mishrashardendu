@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   authors: [
     {
       name: 'Shardendu Mishra',
-      url: 'https://mishrashardendu22.is-a.dev',
+      url: 'https://mishrashardendu22.dev',
     },
   ],
 
@@ -85,14 +85,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://mishrashardendu22.is-a.dev/',
+    url: 'https://mishrashardendu22.dev/',
     siteName: 'Shardendu Mishra Portfolio',
     title: 'Shardendu Mishra | Software Engineer & Developer',
     description:
       'Portfolio of Shardendu Mishra - Software Engineer passionate about Go, AI, and building impactful tools.',
     images: [
       {
-        url: 'https://mishrashardendu22.is-a.dev/og-image.png',
+        url: 'https://mishrashardendu22.dev/og-image.png',
         width: 1200,
         height: 630,
         alt: 'Shardendu Mishra Portfolio',
@@ -108,7 +108,7 @@ export const metadata: Metadata = {
     description:
       'Portfolio of Shardendu Mishra - Software Engineer passionate about Go, AI, and building impactful tools.',
     creator: '@Shardendu_M',
-    images: ['https://mishrashardendu22.is-a.dev/twitter-image.png'],
+    images: ['https://mishrashardendu22.dev/twitter-image.png'],
   },
 
   // Verification
@@ -119,15 +119,15 @@ export const metadata: Metadata = {
 
   // Alternate languages (if applicable)
   alternates: {
-    canonical: 'https://mishrashardendu22.is-a.dev/',
+    canonical: 'https://mishrashardendu22.dev/',
     languages: {
-      'en-US': 'https://mishrashardendu22.is-a.dev/',
+      'en-US': 'https://mishrashardendu22.dev/',
       // Add more languages if needed
     },
   },
 
   // Other
-  metadataBase: new URL('https://mishrashardendu22.is-a.dev'),
+  metadataBase: new URL('https://mishrashardendu22.dev'),
   category: 'technology',
 }
 ```
@@ -156,11 +156,11 @@ export const metadata: Metadata = {
     <meta name="author" content="Shardendu Mishra" />
 
     <!-- Canonical URL -->
-    <link rel="canonical" href="https://mishrashardendu22.is-a.dev/" />
+    <link rel="canonical" href="https://mishrashardendu22.dev/" />
 
     <!-- Alternate Languages (if applicable) -->
-    <link rel="alternate" hreflang="en" href="https://mishrashardendu22.is-a.dev/" />
-    <link rel="alternate" hreflang="x-default" href="https://mishrashardendu22.is-a.dev/" />
+    <link rel="alternate" hreflang="en" href="https://mishrashardendu22.dev/" />
+    <link rel="alternate" hreflang="x-default" href="https://mishrashardendu22.dev/" />
 
     <!-- Robots -->
     <meta name="robots" content="index, follow" />
@@ -175,14 +175,14 @@ export const metadata: Metadata = {
 
     <!-- OpenGraph Meta Tags -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mishrashardendu22.is-a.dev/" />
+    <meta property="og:url" content="https://mishrashardendu22.dev/" />
     <meta property="og:site_name" content="Shardendu Mishra Portfolio" />
     <meta property="og:title" content="Shardendu Mishra | Software Engineer & Developer" />
     <meta
       property="og:description"
       content="Portfolio of Shardendu Mishra - Software Engineer passionate about Go, AI, and building impactful tools."
     />
-    <meta property="og:image" content="https://mishrashardendu22.is-a.dev/og-image.png" />
+    <meta property="og:image" content="https://mishrashardendu22.dev/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Shardendu Mishra Portfolio" />
@@ -197,7 +197,7 @@ export const metadata: Metadata = {
       name="twitter:description"
       content="Portfolio of Shardendu Mishra - Software Engineer passionate about Go, AI, and building impactful tools."
     />
-    <meta name="twitter:image" content="https://mishrashardendu22.is-a.dev/twitter-image.png" />
+    <meta name="twitter:image" content="https://mishrashardendu22.dev/twitter-image.png" />
     <meta name="twitter:image:alt" content="Shardendu Mishra Portfolio" />
 
     <!-- Favicon and Icons -->
@@ -229,8 +229,8 @@ export const metadata: Metadata = {
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Shardendu Mishra",
-        "url": "https://mishrashardendu22.is-a.dev/",
-        "image": "https://mishrashardendu22.is-a.dev/profile.jpg",
+        "url": "https://mishrashardendu22.dev/",
+        "image": "https://mishrashardendu22.dev/profile.jpg",
         "sameAs": [
           "https://www.linkedin.com/in/shardendumishra22/",
           "https://github.com/MishraShardendu22",
@@ -251,8 +251,8 @@ export const metadata: Metadata = {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "Shardendu Mishra",
-        "url": "https://mishrashardendu22.is-a.dev/",
-        "logo": "https://mishrashardendu22.is-a.dev/logo.png",
+        "url": "https://mishrashardendu22.dev/",
+        "logo": "https://mishrashardendu22.dev/logo.png",
         "sameAs": [
           "https://www.linkedin.com/in/shardendumishra22/",
           "https://github.com/MishraShardendu22",
@@ -279,16 +279,16 @@ export const metadata: Metadata = {
 <!-- Blog Post Specific -->
 <title>Blog Post Title | Shardendu Mishra Blog</title>
 <meta name="description" content="Blog post description under 160 characters" />
-<link rel="canonical" href="https://mishrashardendu22.is-a.dev/blog/post-slug" />
+<link rel="canonical" href="https://blog.mishrashardendu22.dev/post-slug" />
 
 <!-- OpenGraph for Blog Post -->
 <meta property="og:type" content="article" />
-<meta property="og:url" content="https://mishrashardendu22.is-a.dev/blog/post-slug" />
+<meta property="og:url" content="https://blog.mishrashardendu22.dev/post-slug" />
 <meta property="og:title" content="Blog Post Title" />
 <meta property="og:description" content="Blog post description under 160 characters" />
 <meta
   property="og:image"
-  content="https://mishrashardendu22.is-a.dev/blog/images/featured-image.jpg"
+  content="https://blog.mishrashardendu22.dev/images/featured-image.jpg"
 />
 <meta property="article:published_time" content="2025-10-15T08:00:00+00:00" />
 <meta property="article:modified_time" content="2025-10-15T10:30:00+00:00" />
@@ -304,25 +304,25 @@ export const metadata: Metadata = {
     "@type": "BlogPosting",
     "headline": "Blog Post Title",
     "description": "Blog post description under 160 characters",
-    "image": "https://mishrashardendu22.is-a.dev/blog/images/featured-image.jpg",
+    "image": "https://blog.mishrashardendu22.dev/images/featured-image.jpg",
     "author": {
       "@type": "Person",
       "name": "Shardendu Mishra",
-      "url": "https://mishrashardendu22.is-a.dev/"
+      "url": "https://mishrashardendu22.dev/"
     },
     "publisher": {
       "@type": "Organization",
       "name": "Shardendu Mishra",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://mishrashardendu22.is-a.dev/logo.png"
+        "url": "https://mishrashardendu22.dev/logo.png"
       }
     },
     "datePublished": "2025-10-15T08:00:00+00:00",
     "dateModified": "2025-10-15T10:30:00+00:00",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": "https://mishrashardendu22.is-a.dev/blog/post-slug"
+      "@id": "https://blog.mishrashardendu22.dev/post-slug"
     },
     "keywords": ["TypeScript", "React", "Web Development"]
   }
@@ -337,8 +337,8 @@ export const metadata: Metadata = {
 
   const title = 'Shardendu Mishra Blog | Technical Articles';
   const description = 'Technical articles about web development, programming, and software engineering insights by Shardendu Mishra.';
-  const canonicalUrl = `https://mishrashardendu22.is-a.dev/blog${$page.url.pathname}`;
-  const imageUrl = 'https://mishrashardendu22.is-a.dev/blog/og-image.png';
+  const canonicalUrl = `https://mishrashardendu22.dev/blog${$page.url.pathname}`;
+  const imageUrl = 'https://blog.mishrashardendu22.dev/og-image.png';
 </script>
 
 <svelte:head>
