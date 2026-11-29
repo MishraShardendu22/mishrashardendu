@@ -67,7 +67,7 @@
           renderedContent = cleanHtml(result);
         }
         
-        const baseUrl = 'https://blogs.mishrashardendu22.is-a.dev';
+        const baseUrl = 'https://blog.mishrashardendu22.dev';
         const blogUrl = `${baseUrl}/read/${blogId}`;
         const cleanContent = (blog.content || '')
           .replace(/#+\s+/g, '')

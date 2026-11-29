@@ -95,7 +95,7 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
               </button>
             )}
             <a
-              href="https://mishrashardendu22.is-a.dev"
+              href="https://mishrashardendu22.dev"
               className="font-bold text-xl text-primary select-none whitespace-nowrap"
             >
               Admin Panel

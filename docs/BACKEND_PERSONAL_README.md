@@ -74,7 +74,7 @@ Returns robots.txt with sitemap location.
 
 ```
 function generateSitemap(request, response):
-    baseURL = "https://mishrashardendu22.is-a.dev"
+    baseURL = "https://mishrashardendu22.dev"
     currentDate = getCurrentDate()
 
     # Initialize XML structure
@@ -155,7 +155,7 @@ const db = require('./database')
 
 router.get('/sitemap.xml', async (req, res) => {
   try {
-    const baseURL = 'https://mishrashardendu22.is-a.dev'
+    const baseURL = 'https://mishrashardendu22.dev'
     const currentDate = new Date().toISOString().split('T')[0]
 
     let sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -233,7 +233,7 @@ API_PORT=8080
 NODE_ENV=production
 
 # CORS
-ALLOWED_ORIGINS=https://mishrashardendu22.is-a.dev
+ALLOWED_ORIGINS=https://mishrashardendu22.dev,https://mishrashardendu22.is-a.dev
 
 # Email Service
 SMTP_HOST=smtp.gmail.com
@@ -242,14 +242,14 @@ SMTP_USER=your-email@gmail.com
 SMTP_PASSWORD=your-app-password
 
 # Canonical URL
-CANONICAL_URL=https://mishrashardendu22.is-a.dev
+CANONICAL_URL=https://mishrashardendu22.dev
 ```
 
 ## Canonical URLs
 
 All API responses that include URLs should use the canonical URL configuration:
 
-- Base URL: `https://mishrashardendu22.is-a.dev`
+- Base URL: `https://mishrashardendu22.dev`
 - API responses should include full canonical URLs
 - Sitemap generation uses canonical URLs
 - Email templates should use canonical URLs

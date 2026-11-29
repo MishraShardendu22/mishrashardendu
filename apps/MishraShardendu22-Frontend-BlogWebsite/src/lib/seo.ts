@@ -25,7 +25,7 @@ const DEFAULT_SEO: SEOConfig = {
   keywords:
     'Shardendu Mishra blog, technical blog, web development articles, programming tutorials, software engineering, Go programming, React tutorials, TypeScript guides, tech insights, developer blog, coding tips, IIIT Dharwad, full stack development, system design',
   image: CDN_IMAGES.PROFESSIONAL,
-  url: 'https://blogs.mishrashardendu22.is-a.dev',
+  url: 'https://blog.mishrashardendu22.dev',
   type: 'website',
   author: 'Shardendu Mishra',
 }
@@ -203,7 +203,7 @@ export function generateBlogPostStructuredData(data: {
     author: {
       '@type': 'Person',
       name: data.author,
-      url: 'https://mishrashardendu22.is-a.dev',
+      url: 'https://mishrashardendu22.dev',
     },
     datePublished: data.datePublished,
     dateModified: data.dateModified || data.datePublished,

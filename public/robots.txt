@@ -5,8 +5,8 @@ User-agent: *
 Allow: /
 
 # Sitemap locations
-Sitemap: https://mishrashardendu22.is-a.dev/sitemap.xml
-Sitemap: https://mishrashardendu22.is-a.dev/blog/sitemap.xml
+Sitemap: https://mishrashardendu22.dev/sitemap.xml
+Sitemap: https://blog.mishrashardendu22.dev/sitemap.xml
 
 # Disallow admin areas (if accessible from root)
 Disallow: /admin/

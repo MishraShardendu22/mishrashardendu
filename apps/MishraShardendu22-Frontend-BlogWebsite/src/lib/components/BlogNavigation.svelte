@@ -57,7 +57,7 @@
     },
     {
       name: "Main Website",
-      href: "https://mishrashardendu22.is-a.dev",
+      href: "https://mishrashardendu22.dev",
       icon: User2,
       description: "Go back to the main website",
       showForAll: true,
@@ -70,7 +70,7 @@
   });
 
   const isRouteActive = (href: string) => {
-    if (href === "/" || href === "https://mishrashardendu22.is-a.dev") {
+    if (href === "/" || href === "https://mishrashardendu22.dev") {
       return false;
     }
 

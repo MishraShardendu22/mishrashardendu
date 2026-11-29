@@ -71,13 +71,13 @@
 
 ## Canonical URLs Used
 
-- Main site: https://mishrashardendu22.is-a.dev/
-- Blog: https://mishrashardendu22.is-a.dev/blog
+- Main site: https://mishrashardendu22.dev/
+- Blog: https://blog.mishrashardendu22.dev
 - All links use absolute URLs with HTTPS
 
 ## Social Links (Used Throughout)
 
-- Website: https://mishrashardendu22.is-a.dev/
+- Website: https://mishrashardendu22.dev/
 - LinkedIn: https://www.linkedin.com/in/shardendumishra22/
 - GitHub: https://github.com/MishraShardendu22
 - Twitter/X: https://x.com/Shardendu_M

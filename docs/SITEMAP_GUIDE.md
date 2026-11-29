@@ -12,19 +12,19 @@ This file references all individual sitemaps across the monorepo:
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/sitemap.xml</loc>
+    <loc>https://mishrashardendu22.dev/sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/blog/sitemap.xml</loc>
+    <loc>https://blog.mishrashardendu22.dev/sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/projects-sitemap.xml</loc>
+    <loc>https://mishrashardendu22.dev/projects-sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/assets-sitemap.xml</loc>
+    <loc>https://mishrashardendu22.dev/assets-sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
 </sitemapindex>
@@ -43,19 +43,19 @@ Each sitemap must include:
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/</loc>
+    <loc>https://mishrashardendu22.dev/</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/projects</loc>
+    <loc>https://mishrashardendu22.dev/projects</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/experiences</loc>
+    <loc>https://mishrashardendu22.dev/experiences</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -71,37 +71,37 @@ Each sitemap must include:
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/</loc>
+    <loc>https://mishrashardendu22.dev/</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/projects</loc>
+    <loc>https://mishrashardendu22.dev/projects</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/experiences</loc>
+    <loc>https://mishrashardendu22.dev/experiences</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/certifications</loc>
+    <loc>https://mishrashardendu22.dev/certifications</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/volunteer</loc>
+    <loc>https://mishrashardendu22.dev/volunteer</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/contact</loc>
+    <loc>https://mishrashardendu22.dev/contact</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
@@ -115,25 +115,25 @@ Each sitemap must include:
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/blog</loc>
+    <loc>https://blog.mishrashardendu22.dev</loc>
     <lastmod>2025-10-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/blog/building-scalable-web-applications</loc>
+    <loc>https://blog.mishrashardendu22.dev/building-scalable-web-applications</loc>
     <lastmod>2025-10-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/blog/introduction-to-typescript</loc>
+    <loc>https://blog.mishrashardendu22.dev/introduction-to-typescript</loc>
     <lastmod>2025-10-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/blog/golang-best-practices</loc>
+    <loc>https://blog.mishrashardendu22.dev/golang-best-practices</loc>
     <lastmod>2025-09-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -147,19 +147,19 @@ Each sitemap must include:
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/projects/portfolio-monorepo</loc>
+    <loc>https://mishrashardendu22.dev/projects/portfolio-monorepo</loc>
     <lastmod>2025-10-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/projects/ai-chatbot-system</loc>
+    <loc>https://mishrashardendu22.dev/projects/ai-chatbot-system</loc>
     <lastmod>2025-09-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://mishrashardendu22.is-a.dev/projects/data-analytics-dashboard</loc>
+    <loc>https://mishrashardendu22.dev/projects/data-analytics-dashboard</loc>
     <lastmod>2025-08-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -176,7 +176,7 @@ Each sitemap must include:
    ```bash
    # Validate XML structure
    curl -X POST "https://www.xml-sitemaps.com/validate-xml-sitemap.html" \
-     -d "url=https://mishrashardendu22.is-a.dev/sitemap.xml"
+     -d "url=https://mishrashardendu22.dev/sitemap.xml"
    ```
 
 2. **Google Search Console**
@@ -198,17 +198,17 @@ Each sitemap must include:
 xmllint --noout sitemap.xml
 
 # Fetch and validate
-curl -I https://mishrashardendu22.is-a.dev/sitemap.xml
+curl -I https://mishrashardendu22.dev/sitemap.xml
 
 # Check sitemap accessibility
-wget --spider https://mishrashardendu22.is-a.dev/sitemap.xml
+wget --spider https://mishrashardendu22.dev/sitemap.xml
 
 # Validate with Python
 python3 -c "
 import requests
 from xml.etree import ElementTree
 
-response = requests.get('https://mishrashardendu22.is-a.dev/sitemap.xml')
+response = requests.get('https://mishrashardendu22.dev/sitemap.xml')
 try:
     ElementTree.fromstring(response.content)
     print('Valid XML')
@@ -224,11 +224,11 @@ except ElementTree.ParseError as e:
 ```bash
 # Method 1: Manual submission
 # Navigate to: https://search.google.com/search-console/sitemaps
-# Add property: mishrashardendu22.is-a.dev
-# Submit sitemap URL: https://mishrashardendu22.is-a.dev/sitemap-index.xml
+# Add property: mishrashardendu22.dev
+# Submit sitemap URL: https://mishrashardendu22.dev/sitemap-index.xml
 
 # Method 2: Ping Google
-curl "https://www.google.com/ping?sitemap=https://mishrashardendu22.is-a.dev/sitemap-index.xml"
+curl "https://www.google.com/ping?sitemap=https://mishrashardendu22.dev/sitemap-index.xml"
 
 # Method 3: robots.txt reference (already included)
 # Google will automatically discover sitemap from robots.txt
@@ -239,19 +239,19 @@ curl "https://www.google.com/ping?sitemap=https://mishrashardendu22.is-a.dev/sit
 ```bash
 # Method 1: Manual submission
 # Navigate to: https://www.bing.com/webmasters/home
-# Add site: mishrashardendu22.is-a.dev
-# Submit sitemap URL: https://mishrashardendu22.is-a.dev/sitemap-index.xml
+# Add site: mishrashardendu22.dev
+# Submit sitemap URL: https://mishrashardendu22.dev/sitemap-index.xml
 
 # Method 2: Ping Bing
-curl "https://www.bing.com/ping?sitemap=https://mishrashardendu22.is-a.dev/sitemap-index.xml"
+curl "https://www.bing.com/ping?sitemap=https://mishrashardendu22.dev/sitemap-index.xml"
 
 # Method 3: Bing API submission
 curl -X POST "https://ssl.bing.com/webmaster/api.svc/json/SubmitUrlbatch?apikey=YOUR_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "siteUrl": "https://mishrashardendu22.is-a.dev",
+    "siteUrl": "https://mishrashardendu22.dev",
     "urlList": [
-      "https://mishrashardendu22.is-a.dev/sitemap-index.xml"
+      "https://mishrashardendu22.dev/sitemap-index.xml"
     ]
   }'
 ```
@@ -261,11 +261,11 @@ curl -X POST "https://ssl.bing.com/webmaster/api.svc/json/SubmitUrlbatch?apikey=
 ```bash
 # Manual submission
 # Navigate to: https://webmaster.yandex.com/
-# Add site: mishrashardendu22.is-a.dev
+# Add site: mishrashardendu22.dev
 # Submit sitemap in site settings
 
 # Ping Yandex
-curl "https://webmaster.yandex.ru/ping?sitemap=https://mishrashardendu22.is-a.dev/sitemap-index.xml"
+curl "https://webmaster.yandex.ru/ping?sitemap=https://mishrashardendu22.dev/sitemap-index.xml"
 ```
 
 ### Baidu Webmaster Tools
@@ -286,9 +286,9 @@ Allow: /
 Disallow: /api/
 Disallow: /admin/
 
-Sitemap: https://mishrashardendu22.is-a.dev/sitemap-index.xml
-Sitemap: https://mishrashardendu22.is-a.dev/sitemap.xml
-Sitemap: https://mishrashardendu22.is-a.dev/blog/sitemap.xml
+Sitemap: https://mishrashardendu22.dev/sitemap-index.xml
+Sitemap: https://mishrashardendu22.dev/sitemap.xml
+Sitemap: https://blog.mishrashardendu22.dev/sitemap.xml
 ```
 
 ## Monitoring and Maintenance
@@ -297,10 +297,10 @@ Sitemap: https://mishrashardendu22.is-a.dev/blog/sitemap.xml
 
 ```bash
 # Weekly: Check sitemap accessibility
-curl -I https://mishrashardendu22.is-a.dev/sitemap-index.xml
+curl -I https://mishrashardendu22.dev/sitemap-index.xml
 
 # Monthly: Validate sitemap content
-curl https://mishrashardendu22.is-a.dev/sitemap-index.xml | xmllint --format -
+curl https://mishrashardendu22.dev/sitemap-index.xml | xmllint --format -
 
 # Monitor Google Search Console
 # Check coverage report for errors
@@ -321,8 +321,8 @@ For dynamic content (blog posts, projects), implement automatic sitemap generati
 # Update lastmod dates
 
 # Notify search engines of updates
-curl "https://www.google.com/ping?sitemap=https://mishrashardendu22.is-a.dev/sitemap-index.xml"
-curl "https://www.bing.com/ping?sitemap=https://mishrashardendu22.is-a.dev/sitemap-index.xml"
+curl "https://www.google.com/ping?sitemap=https://mishrashardendu22.dev/sitemap-index.xml"
+curl "https://www.bing.com/ping?sitemap=https://mishrashardendu22.dev/sitemap-index.xml"
 ```
 
 ## Priority Guidelines
@@ -374,7 +374,7 @@ xmllint --noout sitemap.xml
 
 ```bash
 # Check robots.txt allows crawling
-curl https://mishrashardendu22.is-a.dev/robots.txt
+curl https://mishrashardendu22.dev/robots.txt
 
 # Verify canonical URLs are correct
 # Check for noindex meta tags

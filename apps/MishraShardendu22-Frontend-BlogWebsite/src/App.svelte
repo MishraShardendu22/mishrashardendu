@@ -112,7 +112,7 @@
   });
 
   function updatePageSEO() {
-    const baseUrl = 'https://blogs.mishrashardendu22.is-a.dev';
+    const baseUrl = 'https://blog.mishrashardendu22.dev';
     
     switch (pageComponent()) {
       case 'login':

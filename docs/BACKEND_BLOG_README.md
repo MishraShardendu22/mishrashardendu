@@ -114,7 +114,7 @@ GET /feed.xml
 
 ```
 function generateBlogSitemap(request, response):
-    baseURL = "https://mishrashardendu22.is-a.dev/blog"
+    baseURL = "https://blog.mishrashardendu22.dev"
 
     # Initialize XML structure
     xml = createXMLDocument()
@@ -182,7 +182,7 @@ const db = require('./database')
 
 router.get('/sitemap.xml', async (req, res) => {
   try {
-    const baseURL = 'https://mishrashardendu22.is-a.dev/blog'
+    const baseURL = 'https://blog.mishrashardendu22.dev'
     const currentDate = new Date().toISOString().split('T')[0]
 
     let sitemap = `<?xml version="1.0" encoding="UTF-8"?>
@@ -260,10 +260,10 @@ module.exports = router
 
 All blog post URLs follow this pattern:
 
-- Base URL: `https://mishrashardendu22.is-a.dev/blog`
-- Blog post: `https://mishrashardendu22.is-a.dev/blog/post-slug`
-- Category: `https://mishrashardendu22.is-a.dev/blog/categories/category-slug`
-- Tag: `https://mishrashardendu22.is-a.dev/blog/tags/tag-slug`
+- Base URL: `https://blog.mishrashardendu22.dev`
+- Blog post: `https://blog.mishrashardendu22.dev/post-slug`
+- Category: `https://blog.mishrashardendu22.dev/categories/category-slug`
+- Tag: `https://blog.mishrashardendu22.dev/tags/tag-slug`
 
 Ensure all API responses include full canonical URLs for proper SEO.
 
@@ -282,10 +282,10 @@ API_PORT=8081
 NODE_ENV=production
 
 # CORS
-ALLOWED_ORIGINS=https://mishrashardendu22.is-a.dev
+ALLOWED_ORIGINS=https://mishrashardendu22.dev,https://blog.mishrashardendu22.dev,https://mishrashardendu22.is-a.dev,https://blogs.mishrashardendu22.is-a.dev
 
 # Canonical URL
-CANONICAL_URL=https://mishrashardendu22.is-a.dev/blog
+CANONICAL_URL=https://blog.mishrashardendu22.dev
 
 # Redis Cache (optional)
 REDIS_URL=redis://localhost:6379
@@ -326,7 +326,7 @@ The API also provides an RSS feed endpoint:
 ```javascript
 router.get('/rss.xml', async (req, res) => {
   try {
-    const baseURL = 'https://mishrashardendu22.is-a.dev/blog'
+    const baseURL = 'https://blog.mishrashardendu22.dev'
 
     const posts = await db.query(`
       SELECT title, slug, summary, published_at, updated_at, author

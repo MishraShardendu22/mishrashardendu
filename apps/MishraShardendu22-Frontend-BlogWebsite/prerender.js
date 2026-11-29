@@ -76,7 +76,7 @@ async function prerender() {
     const blogId = blog.id
     const blogTitle = blog.title
     const blogSummary = blog.summary || blog.title
-    const blogUrl = `https://blogs.mishrashardendu22.is-a.dev/read/${blogId}`
+    const blogUrl = `https://blog.mishrashardendu22.dev/read/${blogId}`
 
     let articleHtml = baseHtml
 
@@ -144,7 +144,7 @@ async function prerender() {
         </div>
         <footer style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid #27272a; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;">
           <a href="/" style="color: #60a5fa; text-decoration: none;">&larr; Browse All Technical Publications</a>
-          <a href="https://mishrashardendu22.is-a.dev" style="color: #60a5fa; text-decoration: none;">Main Portfolio &rarr;</a>
+          <a href="https://mishrashardendu22.dev" style="color: #60a5fa; text-decoration: none;">Main Portfolio &rarr;</a>
         </footer>
       </article>
     </div>`

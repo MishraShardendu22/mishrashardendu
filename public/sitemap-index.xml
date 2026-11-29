@@ -3,25 +3,25 @@
   
   <!-- Main Personal Website Sitemap -->
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/sitemap.xml</loc>
+    <loc>https://mishrashardendu22.dev/sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   
   <!-- Blog Website Sitemap -->
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/blog/sitemap.xml</loc>
+    <loc>https://blog.mishrashardendu22.dev/sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   
   <!-- Projects Sitemap -->
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/projects-sitemap.xml</loc>
+    <loc>https://mishrashardendu22.dev/projects-sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   
   <!-- Assets Sitemap (Images, Videos) -->
   <sitemap>
-    <loc>https://mishrashardendu22.is-a.dev/assets-sitemap.xml</loc>
+    <loc>https://mishrashardendu22.dev/assets-sitemap.xml</loc>
     <lastmod>2025-10-15</lastmod>
   </sitemap>
   

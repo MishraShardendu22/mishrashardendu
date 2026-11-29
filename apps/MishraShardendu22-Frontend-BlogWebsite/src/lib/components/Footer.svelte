@@ -19,18 +19,18 @@
   } from "lucide-svelte";
 
   const QUICK_LINKS = [
-    { name: "Social Media", url: "https://mishrashardendu22.is-a.dev/links", icon: Users },
-    { name: "RSS Feed", url: "https://mishrashardendu22.is-a.dev/feed.xml", icon: Rss },
-    { name: "Project", url: "https://mishrashardendu22.is-a.dev/projects", icon: Folder },
-    { name: "Certification", url: "https://mishrashardendu22.is-a.dev/certificates", icon: Award },
+    { name: "Social Media", url: "https://mishrashardendu22.dev/links", icon: Users },
+    { name: "RSS Feed", url: "https://mishrashardendu22.dev/feed.xml", icon: Rss },
+    { name: "Project", url: "https://mishrashardendu22.dev/projects", icon: Folder },
+    { name: "Certification", url: "https://mishrashardendu22.dev/certificates", icon: Award },
   ];
 
   const MY_WEBSITES = [
     { name: "Frozen UI", url: "https://shardendu.is-a.dev", icon: Package },
     { name: "Github Backup", url: "https://github.mishrashardendu22.is-a.dev", icon: Code },
-    { name: "Personal Website", url: "https://mishrashardendu22.is-a.dev", icon: BookOpen },
-    { name: "Observatory UI", url: "https://design.mishrashardendu22.is-a.dev", icon: Cpu },
-    { name: "Documentation", url: "https://docs.mishrashardendu22.is-a.dev", icon: Folder },
+    { name: "Personal Website", url: "https://mishrashardendu22.dev", icon: BookOpen },
+    { name: "Holdfast Design", url: "https://holdfast-design.mishrashardendu22.dev", icon: Cpu },
+    { name: "Holdfast Docs", url: "https://holdfast-docs.mishrashardendu22.dev", icon: Folder },
   ];
 
   const SOCIAL_MEDIA = [
@@ -108,7 +108,7 @@
             If you want to chat about engineering, technology, or have questions about my work, feel free to reach out.
           </p>
           <a
-            href="https://mishrashardendu22.is-a.dev/#contact"
+            href="https://mishrashardendu22.dev/#contact"
             class="inline-flex items-center gap-2 px-5 py-2.5 bg-[#d9a55b] hover:bg-[#e6b56c] text-[#0e0c0a] text-sm font-semibold rounded-lg transition-colors duration-200"
           >
             <span>Send a Message</span>
