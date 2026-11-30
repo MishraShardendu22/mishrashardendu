@@ -151,12 +151,13 @@ const apiRequest = async <T>(endpoint: string, options: RequestInit = {}): Promi
 
     // Handle HTTP errors
     if (!response.ok) {
+      const body = (data ?? {}) as { error?: string; message?: string }
       const errorMessage =
-        data.error || data.message || `Request failed with status ${response.status}`
+        body.error || body.message || `Request failed with status ${response.status}`
       throw new ApiError(errorMessage, response.status, data)
     }
 
-    return data
+    return data as T
   } catch (error) {
     // If it's already an ApiError, re-throw it
     if (error instanceof ApiError) {

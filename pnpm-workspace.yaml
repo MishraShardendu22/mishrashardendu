@@ -2,6 +2,9 @@ packages:
   - apps/*
   - packages/*
 
+# Only install releases that are at least 7 days old (minutes).
+minimumReleaseAge: 10080
+
 ignoredBuiltDependencies:
   - '@tsparticles/engine'
   - '@vercel/speed-insights'

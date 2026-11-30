@@ -1,8 +1,8 @@
-import type { JSX } from 'preact'
+import type { ButtonHTMLAttributes } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
-export interface ButtonProps extends JSX.HTMLAttributes<HTMLButtonElement> {
+export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: 'default' | 'ghost' | 'outline' | 'destructive'
   size?: 'default' | 'sm' | 'lg'
   disabled?: boolean

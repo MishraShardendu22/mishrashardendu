@@ -16,7 +16,7 @@
     Play,
     Camera,
     Terminal
-  } from "lucide-svelte";
+  } from "@lucide/svelte";
 
   const QUICK_LINKS = [
     { name: "Social Media", url: "https://mishrashardendu22.dev/links", icon: Users },

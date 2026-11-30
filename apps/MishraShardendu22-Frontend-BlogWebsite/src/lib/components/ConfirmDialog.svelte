@@ -1,6 +1,6 @@
 <script lang="ts">
   import { confirmStore } from "../confirm";
-  import { X } from 'lucide-svelte';
+  import { X } from '@lucide/svelte';
 
   let state: any = { open: false, message: '', title: '' };
 

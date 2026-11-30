@@ -7,7 +7,7 @@
   import Button from "./ui/button.svelte";
   import { navigateTo } from "../navigation";
   import OTPVerification from "./OTPVerification.svelte";
-  import { LogIn, Mail, Lock, User } from "lucide-svelte";
+  import { LogIn, Mail, Lock, User } from "@lucide/svelte";
   import { validateEmail, validatePassword, validateName } from "../validation";
 
   let name = $state("");

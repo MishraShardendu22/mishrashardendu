@@ -7,7 +7,7 @@
     BarChart3,
     MessageCircle,
     Plus,
-  } from "lucide-svelte";
+  } from "@lucide/svelte";
   import { toast } from "../toast";
   import { onMount } from "svelte";
   import { confirm } from "../confirm";

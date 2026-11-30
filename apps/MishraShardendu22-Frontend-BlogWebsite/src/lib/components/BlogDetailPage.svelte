@@ -13,7 +13,7 @@
   import { validateCommentContent } from "../validation";
   import { blogApi, commentApi, type Blog, type Comment } from "../api";
   import { updateSEO, generateBlogPostStructuredData, insertStructuredData, truncateDescription } from "../seo";
-  import { Calendar, MessageCircle, Send, Trash, Share2, Check, Edit, ChevronDown, ChevronUp } from "lucide-svelte";
+  import { Calendar, MessageCircle, Send, Trash, Share2, Check, Edit, ChevronDown, ChevronUp } from "@lucide/svelte";
 
   const basePath = '';
   import { resolveImageUrl } from "../utils/image";

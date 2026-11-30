@@ -5,7 +5,7 @@
   import Label from "./ui/label.svelte";
   import Button from "./ui/button.svelte";
   import Textarea from "./ui/textarea.svelte";
-  import { Save, X, Plus } from "lucide-svelte";
+  import { Save, X, Plus } from "@lucide/svelte";
   import { validateBlogTitle, validateBlogContent, validateTag } from "../validation";
   import { navigateTo } from "../navigation";
 

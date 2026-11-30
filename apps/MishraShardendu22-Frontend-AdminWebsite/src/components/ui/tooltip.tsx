@@ -1,4 +1,4 @@
-import type { JSX } from 'preact'
+import type { HTMLAttributes, JSX } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
@@ -23,7 +23,7 @@ const TooltipTrigger = ({ children }: { children: JSX.Element | JSX.Element[] })
   return <div>{children}</div>
 }
 
-interface TooltipContentProps extends JSX.HTMLAttributes<HTMLDivElement> {
+interface TooltipContentProps extends HTMLAttributes<HTMLDivElement> {
   sideOffset?: number
 }
 

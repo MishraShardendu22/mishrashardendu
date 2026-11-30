@@ -10,7 +10,7 @@ export default defineConfig(() => {
     plugins: [svelte(), tailwindcss()],
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, './src'),
+        '@': path.resolve(import.meta.dirname, './src'),
       },
     },
     appType: 'spa' as const,
@@ -52,7 +52,7 @@ export default defineConfig(() => {
               return 'vendor-svelte'
             }
             // Icon libraries - often large, separate chunk
-            if (id.includes('lucide-svelte') || id.includes('lucide-react')) {
+            if (id.includes('@lucide/svelte') || id.includes('lucide-react')) {
               return 'vendor-icons'
             }
             // Markdown processing - lazy load
@@ -74,7 +74,7 @@ export default defineConfig(() => {
     // Optimize dependencies
     optimizeDeps: {
       include: ['svelte', 'marked', 'dompurify'],
-      exclude: ['lucide-svelte'],
+      exclude: ['@lucide/svelte'],
     },
     // Esbuild options for better minification
     esbuild: {

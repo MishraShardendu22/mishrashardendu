@@ -1,8 +1,8 @@
-import type { JSX } from 'preact'
+import type { LabelHTMLAttributes } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
-export interface LabelProps extends JSX.HTMLAttributes<HTMLLabelElement> {
+export interface LabelProps extends LabelHTMLAttributes<HTMLLabelElement> {
   htmlFor?: string
 }
 

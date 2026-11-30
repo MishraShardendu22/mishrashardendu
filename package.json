@@ -48,16 +48,16 @@
     "validate": "pnpm check && pnpm typecheck && pnpm test && pnpm build"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.4",
-    "@playwright/test": "1.61.1",
-    "@vitest/coverage-v8": "4.1.10",
-    "esbuild": "0.28.1",
+    "@biomejs/biome": "2.6.8",
+    "@playwright/test": "1.65.1",
+    "@vitest/coverage-v8": "5.1.1",
+    "esbuild": "0.28.2",
     "husky": "^9.1.7",
-    "turbo": "^2.10.12"
+    "turbo": "^2.11.13"
   },
   "engines": {
     "node": ">=22.13.0",
     "pnpm": ">=10.0.0"
   },
-  "packageManager": "pnpm@10.28.2"
+  "packageManager": "pnpm@10.34.9"
 }
