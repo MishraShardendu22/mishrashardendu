@@ -273,7 +273,7 @@ public/                           # Static assets
 
 ### Prerequisites
 
-- Node.js >= 18.0.0
+- Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
 - PNPM >= 9.0.0
 - Access to backend API
 - Admin credentials

@@ -142,12 +142,12 @@ Shared TypeScript configurations for consistent type checking across projects.
 
 ### Core
 
-| Technology | Version | Purpose               |
-| ---------- | ------- | --------------------- |
-| Node.js    | 18+     | Runtime environment   |
-| PNPM       | 9.0.0   | Package manager       |
-| Turborepo  | 2.5.8   | Monorepo build system |
-| TypeScript | 5.8     | Type safety           |
+| Technology | Version  | Purpose               |
+| ---------- | -------- | --------------------- |
+| Node.js    | 22.22.2+ | Runtime environment   |
+| PNPM       | 9.0.0    | Package manager       |
+| Turborepo  | 2.5.8    | Monorepo build system |
+| TypeScript | 5.8      | Type safety           |
 
 ### Frontend
 
@@ -182,7 +182,7 @@ Shared TypeScript configurations for consistent type checking across projects.
 
 ### Prerequisites
 
-- Node.js >= 18.0.0
+- Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
 - PNPM >= 9.0.0
 - PostgreSQL >= 15 (for database-backed apps)
 
@@ -539,7 +539,7 @@ Last Updated: October 2025 - Version 3.0.0 - Monorepo Architecture
 
 ## Prerequisites
 
-- Node.js 18+
+- Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
 - PNPM 9.x
 - PostgreSQL 15+
 - MongoDB 7.0+ (optional; used for portfolio data)
@@ -759,7 +759,7 @@ jobs:
           version: 9
       - uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck

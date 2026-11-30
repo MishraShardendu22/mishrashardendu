@@ -23,7 +23,7 @@ A modern, production-ready blog frontend built with Svelte 5, TypeScript, and Vi
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
 - pnpm (or npm/yarn)
 - Backend API running (see [Backend Setup](../Backend/MishraShardendu22-Backend-BlogWebsite/README.md))
 
