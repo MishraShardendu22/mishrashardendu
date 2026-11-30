@@ -1,4 +1,4 @@
-import type { JSX } from 'preact'
+import type { HTMLAttributes, JSX } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
@@ -23,7 +23,7 @@ const PopoverTrigger = ({
   return <div onClick={onClick}>{children}</div>
 }
 
-interface PopoverContentProps extends JSX.HTMLAttributes<HTMLDivElement> {
+interface PopoverContentProps extends HTMLAttributes<HTMLDivElement> {
   align?: 'center' | 'start' | 'end'
   sideOffset?: number
 }

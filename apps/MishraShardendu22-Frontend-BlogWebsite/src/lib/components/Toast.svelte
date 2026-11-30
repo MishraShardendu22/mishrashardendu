@@ -1,6 +1,6 @@
 <script lang="ts">
   import { toastStore, type Toast } from "../toast";
-  import { X, CheckCircle, AlertCircle, AlertTriangle, Info } from "lucide-svelte";
+  import { X, CheckCircle, AlertCircle, AlertTriangle, Info } from "@lucide/svelte";
   import { fly, fade } from "svelte/transition";
 
   let containerStyle = $state('');

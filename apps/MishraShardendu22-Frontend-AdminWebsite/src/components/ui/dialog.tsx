@@ -1,5 +1,5 @@
 import { X } from 'lucide-react'
-import type { JSX } from 'preact'
+import type { HeadingHTMLAttributes, HTMLAttributes, JSX } from 'preact'
 import { createContext } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { useContext, useEffect } from 'preact/hooks'
@@ -61,14 +61,14 @@ const DialogClose = ({
   return <div onClick={onClick}>{children}</div>
 }
 
-const DialogOverlay = forwardRef<HTMLDivElement, JSX.HTMLAttributes<HTMLDivElement>>(
+const DialogOverlay = forwardRef<HTMLDivElement, HTMLAttributes<HTMLDivElement>>(
   ({ className, ...props }, ref) => (
     <div ref={ref} className={cn('fixed inset-0 z-50 bg-black/80', className)} {...props} />
   )
 )
 DialogOverlay.displayName = 'DialogOverlay'
 
-interface DialogContentProps extends JSX.HTMLAttributes<HTMLDivElement> {
+interface DialogContentProps extends HTMLAttributes<HTMLDivElement> {
   onClose?: () => void
 }
 
@@ -103,12 +103,12 @@ const DialogContent = forwardRef<HTMLDivElement, DialogContentProps>(
 )
 DialogContent.displayName = 'DialogContent'
 
-const DialogHeader = ({ className, ...props }: JSX.HTMLAttributes<HTMLDivElement>) => (
+const DialogHeader = ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => (
   <div className={cn('flex flex-col space-y-1.5 text-center sm:text-left', className)} {...props} />
 )
 DialogHeader.displayName = 'DialogHeader'
 
-const DialogFooter = ({ className, ...props }: JSX.HTMLAttributes<HTMLDivElement>) => (
+const DialogFooter = ({ className, ...props }: HTMLAttributes<HTMLDivElement>) => (
   <div
     className={cn('flex flex-col-reverse sm:flex-row sm:justify-end sm:space-x-2', className)}
     {...props}
@@ -116,7 +116,7 @@ const DialogFooter = ({ className, ...props }: JSX.HTMLAttributes<HTMLDivElement
 )
 DialogFooter.displayName = 'DialogFooter'
 
-const DialogTitle = forwardRef<HTMLHeadingElement, JSX.HTMLAttributes<HTMLHeadingElement>>(
+const DialogTitle = forwardRef<HTMLHeadingElement, HeadingHTMLAttributes<HTMLHeadingElement>>(
   ({ className, ...props }, ref) => (
     <h2
       ref={ref}
@@ -127,12 +127,11 @@ const DialogTitle = forwardRef<HTMLHeadingElement, JSX.HTMLAttributes<HTMLHeadin
 )
 DialogTitle.displayName = 'DialogTitle'
 
-const DialogDescription = forwardRef<
-  HTMLParagraphElement,
-  JSX.HTMLAttributes<HTMLParagraphElement>
->(({ className, ...props }, ref) => (
-  <p ref={ref} className={cn('text-sm text-muted-foreground', className)} {...props} />
-))
+const DialogDescription = forwardRef<HTMLParagraphElement, HTMLAttributes<HTMLParagraphElement>>(
+  ({ className, ...props }, ref) => (
+    <p ref={ref} className={cn('text-sm text-muted-foreground', className)} {...props} />
+  )
+)
 DialogDescription.displayName = 'DialogDescription'
 
 export {

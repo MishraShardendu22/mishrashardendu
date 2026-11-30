@@ -3,7 +3,7 @@
   import Input from "./ui/input.svelte";
   import Label from "./ui/label.svelte";
   import Card from "./ui/card.svelte";
-  import { ShieldCheck, Mail, RefreshCw } from "lucide-svelte";
+  import { ShieldCheck, Mail, RefreshCw } from "@lucide/svelte";
   import { authStore } from "../auth";
   import { toast } from "../toast";
   import { validateOTP } from "../validation";

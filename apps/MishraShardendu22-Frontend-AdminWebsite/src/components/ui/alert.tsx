@@ -1,8 +1,8 @@
-import type { JSX } from 'preact'
+import type { HTMLAttributes } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
-interface AlertProps extends JSX.HTMLAttributes<HTMLDivElement> {
+interface AlertProps extends HTMLAttributes<HTMLDivElement> {
   variant?: 'default' | 'destructive'
 }
 
@@ -23,7 +23,7 @@ const Alert = forwardRef<HTMLDivElement, AlertProps>(
 )
 Alert.displayName = 'Alert'
 
-const AlertDescription = forwardRef<HTMLParagraphElement, JSX.HTMLAttributes<HTMLParagraphElement>>(
+const AlertDescription = forwardRef<HTMLParagraphElement, HTMLAttributes<HTMLParagraphElement>>(
   ({ className, ...props }, ref) => (
     <div ref={ref} className={cn('text-sm [&_p]:leading-relaxed', className)} {...props} />
   )

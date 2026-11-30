@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { AlertCircle, RefreshCw } from "lucide-svelte";
+  import { AlertCircle, RefreshCw } from "@lucide/svelte";
   import Button from "../ui/button.svelte";
 
   interface Props {

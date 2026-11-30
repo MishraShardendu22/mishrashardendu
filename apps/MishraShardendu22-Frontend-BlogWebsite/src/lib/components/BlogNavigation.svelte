@@ -7,7 +7,7 @@
   import { resolveImageUrl } from "../utils/image";
   import { navigateTo } from "../navigation";
   import CompactEmailVerification from "./CompactEmailVerification.svelte";
-  import { BookOpen, Plus, LogOut, Menu, X, Glasses, LayoutDashboard, User2, LogIn, BookAIcon } from "lucide-svelte";
+  import { BookOpen, Plus, LogOut, Menu, X, Glasses, LayoutDashboard, User2, LogIn, BookAIcon } from "@lucide/svelte";
 
   let isMobileMenuOpen = $state(false);
   let currentPath = $state(window.location.pathname);

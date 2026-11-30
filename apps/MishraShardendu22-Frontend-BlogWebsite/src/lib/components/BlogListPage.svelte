@@ -6,7 +6,7 @@
   import BlogCard from "./BlogCard.svelte";
   import { Skeleton, EmptyState } from "./shared";
   import { blogApi, type Blog } from "../api";
-  import { BookOpen, Plus, Search } from "lucide-svelte";
+  import { BookOpen, Plus, Search } from "@lucide/svelte";
   import { navigateTo } from "../navigation";
   import { PAGINATION } from "../constants";
 

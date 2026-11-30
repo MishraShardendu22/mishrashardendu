@@ -1,8 +1,8 @@
-import type { JSX } from 'preact'
+import type { HTMLAttributes } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
-export interface BadgeProps extends JSX.HTMLAttributes<HTMLDivElement> {
+export interface BadgeProps extends HTMLAttributes<HTMLDivElement> {
   variant?: 'default' | 'secondary' | 'destructive' | 'outline'
 }
 

@@ -1,9 +1,10 @@
 import { Check } from 'lucide-react'
-import type { JSX } from 'preact'
+import type { LooseInputHTMLAttributes } from 'preact'
 import { forwardRef } from 'preact/compat'
 import { cn } from '../../lib/utils'
 
-export interface CheckboxProps extends Omit<JSX.HTMLAttributes<HTMLInputElement>, 'type'> {
+export interface CheckboxProps
+  extends Omit<LooseInputHTMLAttributes<HTMLInputElement>, 'type' | 'role' | 'checked'> {
   checked?: boolean
   onCheckedChange?: (checked: boolean) => void
 }

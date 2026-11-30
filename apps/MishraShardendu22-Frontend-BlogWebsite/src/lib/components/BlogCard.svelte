@@ -5,7 +5,7 @@
   import type { Blog as ApiBlog } from "../api";
   import { resolveImageUrl } from "../utils/image";
   import OptimizedImage from "./OptimizedImage.svelte";
-  import { MessageCircle, Clock } from "lucide-svelte";
+  import { MessageCircle, Clock } from "@lucide/svelte";
 
   type Blog = ApiBlog;
 

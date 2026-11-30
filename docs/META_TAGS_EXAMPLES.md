@@ -232,10 +232,10 @@ export const metadata: Metadata = {
         "url": "https://mishrashardendu22.dev/",
         "image": "https://mishrashardendu22.dev/profile.jpg",
         "sameAs": [
-          "https://www.linkedin.com/in/shardendumishra22/",
+          "https://www.linkedin.com/in/mishrashardendu22/",
           "https://github.com/MishraShardendu22",
           "https://x.com/Shardendu_M",
-          "https://leetcode.com/u/ShardenduMishra22/"
+          "https://leetcode.com/u/MishraShardendu22/"
         ],
         "jobTitle": "Software Engineer",
         "worksFor": {
@@ -254,10 +254,10 @@ export const metadata: Metadata = {
         "url": "https://mishrashardendu22.dev/",
         "logo": "https://mishrashardendu22.dev/logo.png",
         "sameAs": [
-          "https://www.linkedin.com/in/shardendumishra22/",
+          "https://www.linkedin.com/in/mishrashardendu22/",
           "https://github.com/MishraShardendu22",
           "https://x.com/Shardendu_M",
-          "https://leetcode.com/u/ShardenduMishra22/"
+          "https://leetcode.com/u/MishraShardendu22/"
         ],
         "contactPoint": {
           "@type": "ContactPoint",

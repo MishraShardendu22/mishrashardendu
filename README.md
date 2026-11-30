@@ -142,12 +142,12 @@ Shared TypeScript configurations for consistent type checking across projects.
 
 ### Core
 
-| Technology | Version | Purpose               |
-| ---------- | ------- | --------------------- |
-| Node.js    | 18+     | Runtime environment   |
-| PNPM       | 9.0.0   | Package manager       |
-| Turborepo  | 2.5.8   | Monorepo build system |
-| TypeScript | 5.8     | Type safety           |
+| Technology | Version  | Purpose               |
+| ---------- | -------- | --------------------- |
+| Node.js    | 22.22.2+ | Runtime environment   |
+| PNPM       | 12.23.0  | Package manager       |
+| Turborepo  | 2.5.8    | Monorepo build system |
+| TypeScript | 5.8      | Type safety           |
 
 ### Frontend
 
@@ -182,8 +182,8 @@ Shared TypeScript configurations for consistent type checking across projects.
 
 ### Prerequisites
 
-- Node.js >= 18.0.0
-- PNPM >= 9.0.0
+- Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
+- PNPM >= 12.0.0
 - PostgreSQL >= 15 (for database-backed apps)
 
 ### Installation
@@ -358,10 +358,10 @@ This project is licensed under the MIT License. See LICENSE file for details.
 **Shardendu Mishra**
 
 - Website: <https://mishrashardendu22.dev/>
-- LinkedIn: <https://www.linkedin.com/in/shardendumishra22/>
+- LinkedIn: <https://www.linkedin.com/in/mishrashardendu22/>
 - GitHub: <https://github.com/MishraShardendu22>
 - Twitter/X: <https://x.com/Shardendu_M>
-- LeetCode: <https://leetcode.com/u/ShardenduMishra22/>
+- LeetCode: <https://leetcode.com/u/MishraShardendu22/>
 - Email: <mishrashardendu22@gmail.com>
 
 For bug reports and feature requests, please use the GitHub issue tracker in the respective repository.
@@ -539,8 +539,8 @@ Last Updated: October 2025 - Version 3.0.0 - Monorepo Architecture
 
 ## Prerequisites
 
-- Node.js 18+
-- PNPM 9.x
+- Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
+- PNPM 12.x
 - PostgreSQL 15+
 - MongoDB 7.0+ (optional; used for portfolio data)
 - Git
@@ -754,12 +754,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: pnpm/action-setup@v3
-        with:
-          version: 9
+      - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 18
+          node-version: 22
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm typecheck

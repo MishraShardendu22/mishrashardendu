@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { FileQuestion, Plus } from "lucide-svelte";
+  import { FileQuestion, Plus } from "@lucide/svelte";
   import Button from "../ui/button.svelte";
   import type { Snippet } from "svelte";
 
@@ -8,7 +8,7 @@
     title: string;
     /** Description text */
     description?: string;
-    /** Icon component (lucide-svelte icon) */
+    /** Icon component (@lucide/svelte icon) */
     icon?: typeof FileQuestion;
     /** Action button text */
     actionLabel?: string;

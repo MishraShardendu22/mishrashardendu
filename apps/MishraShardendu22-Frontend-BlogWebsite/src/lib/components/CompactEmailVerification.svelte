@@ -4,7 +4,7 @@
   import { onDestroy } from "svelte";
   import { authStore } from "../auth";
   import Button from "./ui/button.svelte";
-  import { Mail, Check, X } from "lucide-svelte";
+  import { Mail, Check, X } from "@lucide/svelte";
 
   
   let otp = $state("");
