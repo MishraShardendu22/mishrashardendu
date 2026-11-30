@@ -78,10 +78,10 @@
 ## Social Links (Used Throughout)
 
 - Website: https://mishrashardendu22.dev/
-- LinkedIn: https://www.linkedin.com/in/shardendumishra22/
+- LinkedIn: https://www.linkedin.com/in/mishrashardendu22/
 - GitHub: https://github.com/MishraShardendu22
 - Twitter/X: https://x.com/Shardendu_M
-- LeetCode: https://leetcode.com/u/ShardenduMishra22/
+- LeetCode: https://leetcode.com/u/MishraShardendu22/
 - Email: mishrashardendu22@gmail.com
 
 ## Notes

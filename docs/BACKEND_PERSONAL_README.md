@@ -233,7 +233,7 @@ API_PORT=8080
 NODE_ENV=production
 
 # CORS
-ALLOWED_ORIGINS=https://mishrashardendu22.dev,https://mishrashardendu22.is-a.dev
+ALLOWED_ORIGINS=https://mishrashardendu22.dev
 
 # Email Service
 SMTP_HOST=smtp.gmail.com

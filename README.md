@@ -358,10 +358,10 @@ This project is licensed under the MIT License. See LICENSE file for details.
 **Shardendu Mishra**
 
 - Website: <https://mishrashardendu22.dev/>
-- LinkedIn: <https://www.linkedin.com/in/shardendumishra22/>
+- LinkedIn: <https://www.linkedin.com/in/mishrashardendu22/>
 - GitHub: <https://github.com/MishraShardendu22>
 - Twitter/X: <https://x.com/Shardendu_M>
-- LeetCode: <https://leetcode.com/u/ShardenduMishra22/>
+- LeetCode: <https://leetcode.com/u/MishraShardendu22/>
 - Email: <mishrashardendu22@gmail.com>
 
 For bug reports and feature requests, please use the GitHub issue tracker in the respective repository.

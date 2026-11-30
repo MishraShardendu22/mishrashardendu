@@ -282,7 +282,7 @@ API_PORT=8081
 NODE_ENV=production
 
 # CORS
-ALLOWED_ORIGINS=https://mishrashardendu22.dev,https://blog.mishrashardendu22.dev,https://mishrashardendu22.is-a.dev,https://blogs.mishrashardendu22.is-a.dev
+ALLOWED_ORIGINS=https://mishrashardendu22.dev,https://blog.mishrashardendu22.dev
 
 # Canonical URL
 CANONICAL_URL=https://blog.mishrashardendu22.dev

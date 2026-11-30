@@ -35,13 +35,13 @@
 
   const SOCIAL_MEDIA = [
     { name: "Twitter", url: "https://x.com/Shardendu_M", icon: Share2 },
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/shardendumishra22", icon: Users },
+    { name: "LinkedIn", url: "https://www.linkedin.com/in/mishrashardendu22/", icon: Users },
     { name: "YouTube", url: "https://www.youtube.com/@Shardendu_Mishra", icon: Play },
     { name: "Instagram", url: "https://www.instagram.com/mishrashardendu22", icon: Camera },
   ];
 
   const CODING_PROFILES = [
-    { name: "LeetCode", url: "https://leetcode.com/u/ShardenduMishra22/", icon: Award },
+    { name: "LeetCode", url: "https://leetcode.com/u/MishraShardendu22/", icon: Award },
     { name: "GitHub Main", url: "https://github.com/MishraShardendu22", icon: Code },
     { name: "GitHub Learning", url: "https://github.com/ShardenduMishra22", icon: Folder },
     { name: "Codeforces", url: "https://codeforces.com/profile/MishraShardendu22", icon: Terminal },

@@ -36,15 +36,15 @@ Every package in the monorepo should include the following metadata for optimal 
     {
       "name": "Shardendu Mishra",
       "email": "mishrashardendu22@gmail.com",
-      "url": "https://www.linkedin.com/in/shardendumishra22/"
+      "url": "https://www.linkedin.com/in/mishrashardendu22/"
     }
   ],
   "social": {
     "website": "https://mishrashardendu22.dev/",
-    "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
+    "linkedin": "https://www.linkedin.com/in/mishrashardendu22/",
     "github": "https://github.com/MishraShardendu22",
     "twitter": "https://x.com/Shardendu_M",
-    "leetcode": "https://leetcode.com/u/ShardenduMishra22/"
+    "leetcode": "https://leetcode.com/u/MishraShardendu22/"
   },
   "engines": {
     "node": ">=22.0.0"
@@ -99,10 +99,10 @@ Every package in the monorepo should include the following metadata for optimal 
   ],
   "social": {
     "website": "https://mishrashardendu22.dev/",
-    "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
+    "linkedin": "https://www.linkedin.com/in/mishrashardendu22/",
     "github": "https://github.com/MishraShardendu22",
     "twitter": "https://x.com/Shardendu_M",
-    "leetcode": "https://leetcode.com/u/ShardenduMishra22/"
+    "leetcode": "https://leetcode.com/u/MishraShardendu22/"
   },
   "engines": {
     "node": ">=22.0.0"
@@ -145,10 +145,10 @@ Every package in the monorepo should include the following metadata for optimal 
   ],
   "social": {
     "website": "https://blog.mishrashardendu22.dev",
-    "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
+    "linkedin": "https://www.linkedin.com/in/mishrashardendu22/",
     "github": "https://github.com/MishraShardendu22",
     "twitter": "https://x.com/Shardendu_M",
-    "leetcode": "https://leetcode.com/u/ShardenduMishra22/"
+    "leetcode": "https://leetcode.com/u/MishraShardendu22/"
   },
   "engines": {
     "node": ">=22.0.0"
@@ -180,7 +180,7 @@ Every package in the monorepo should include the following metadata for optimal 
   "license": "MIT",
   "keywords": ["admin", "dashboard", "portfolio", "cms", "preact", "vite", "typescript"],
   "social": {
-    "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
+    "linkedin": "https://www.linkedin.com/in/mishrashardendu22/",
     "github": "https://github.com/MishraShardendu22"
   },
   "engines": {
@@ -227,10 +227,10 @@ The social field is a custom addition that helps with documentation and profile 
 ```json
 "social": {
   "website": "https://mishrashardendu22.dev/",
-  "linkedin": "https://www.linkedin.com/in/shardendumishra22/",
+  "linkedin": "https://www.linkedin.com/in/mishrashardendu22/",
   "github": "https://github.com/MishraShardendu22",
   "twitter": "https://x.com/Shardendu_M",
-  "leetcode": "https://leetcode.com/u/ShardenduMishra22/"
+  "leetcode": "https://leetcode.com/u/MishraShardendu22/"
 }
 ```
 
