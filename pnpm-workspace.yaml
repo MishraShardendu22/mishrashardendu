@@ -5,12 +5,22 @@ packages:
 # Only install releases that are at least 7 days old (minutes).
 minimumReleaseAge: 10080
 
-ignoredBuiltDependencies:
-  - '@tsparticles/engine'
-  - '@vercel/speed-insights'
-  - esbuild
-  - sharp
-  - unrs-resolver
+# Settings that used to live in .npmrc; pnpm 11+ reads only auth and
+# registry settings from .npmrc.
+autoInstallPeers: true
+strictPeerDependencies: false
+shamefullyHoist: true
+nodeLinker: isolated
+saveExact: true
+
+# Dependencies whose install scripts stay skipped (pnpm 11+ replaced
+# ignoredBuiltDependencies with allowBuilds).
+allowBuilds:
+  '@tsparticles/engine': false
+  '@vercel/speed-insights': false
+  esbuild: false
+  sharp: false
+  unrs-resolver: false
 
 overrides:
   mdast-util-to-hast@>=13.0.0 <13.2.1: '>=13.2.1'

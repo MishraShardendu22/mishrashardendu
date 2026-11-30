@@ -50,7 +50,7 @@ Use this template for creating professional README files for each application in
 ### Prerequisites
 
 - Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
-- PNPM >= 9.0.0
+- PNPM >= 12.0.0
 - [Other dependencies]
 
 ### Installation

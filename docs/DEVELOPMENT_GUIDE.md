@@ -7,7 +7,7 @@ Complete development guide for the portfolio website.
 ### Prerequisites
 
 - Node.js ^22.22.2, ^24.15.0 or >= 26.0.0
-- pnpm 8+
+- pnpm 12+
 - Git
 
 ### Installation
