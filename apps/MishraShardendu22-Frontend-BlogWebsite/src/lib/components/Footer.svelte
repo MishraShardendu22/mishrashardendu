@@ -36,7 +36,7 @@
   const SOCIAL_MEDIA = [
     { name: "Twitter", url: "https://x.com/Shardendu_M", icon: Share2 },
     { name: "LinkedIn", url: "https://www.linkedin.com/in/mishrashardendu22/", icon: Users },
-    { name: "YouTube", url: "https://www.youtube.com/@Shardendu_Mishra", icon: Play },
+    { name: "YouTube", url: "https://www.youtube.com/@mishrashardendu22", icon: Play },
     { name: "Instagram", url: "https://www.instagram.com/mishrashardendu22", icon: Camera },
   ];
 

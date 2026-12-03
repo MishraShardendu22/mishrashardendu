@@ -11,6 +11,7 @@
 ## Author & Platform Links
 - Author: Shardendu Mishra (Software Engineer)
 - Main Portfolio: https://mishrashardendu22.dev
+- YouTube: https://www.youtube.com/@mishrashardendu22
 - Systems Lab: https://github.mishrashardendu22.is-a.dev
 - Sitemap: https://blog.mishrashardendu22.dev/sitemap.xml
 - Robots: https://blog.mishrashardendu22.dev/robots.txt
