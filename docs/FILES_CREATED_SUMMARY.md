@@ -79,6 +79,7 @@
 
 - Website: https://mishrashardendu22.dev/
 - LinkedIn: https://www.linkedin.com/in/mishrashardendu22/
+- YouTube: https://www.youtube.com/@mishrashardendu22
 - GitHub: https://github.com/MishraShardendu22
 - Twitter/X: https://x.com/Shardendu_M
 - LeetCode: https://leetcode.com/u/MishraShardendu22/

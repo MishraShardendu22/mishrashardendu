@@ -233,6 +233,7 @@ export const metadata: Metadata = {
         "image": "https://mishrashardendu22.dev/profile.jpg",
         "sameAs": [
           "https://www.linkedin.com/in/mishrashardendu22/",
+          "https://www.youtube.com/@mishrashardendu22",
           "https://github.com/MishraShardendu22",
           "https://x.com/Shardendu_M",
           "https://leetcode.com/u/MishraShardendu22/"
@@ -255,6 +256,7 @@ export const metadata: Metadata = {
         "logo": "https://mishrashardendu22.dev/logo.png",
         "sameAs": [
           "https://www.linkedin.com/in/mishrashardendu22/",
+          "https://www.youtube.com/@mishrashardendu22",
           "https://github.com/MishraShardendu22",
           "https://x.com/Shardendu_M",
           "https://leetcode.com/u/MishraShardendu22/"
