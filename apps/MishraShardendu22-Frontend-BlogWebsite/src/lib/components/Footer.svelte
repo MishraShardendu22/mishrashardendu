@@ -12,39 +12,70 @@
     BookOpen,
     Shield,
     Package,
-    Share2,
     Play,
     Camera,
-    Terminal
+    Terminal,
+    Archive,
+    AtSign,
+    Briefcase,
+    GitBranch,
+    Hash,
+    House,
+    Link,
+    Newspaper,
+    PenLine
   } from "@lucide/svelte";
 
-  const QUICK_LINKS = [
-    { name: "Social Media", url: "https://mishrashardendu22.dev/links", icon: Users },
-    { name: "RSS Feed", url: "https://mishrashardendu22.dev/feed.xml", icon: Rss },
-    { name: "Project", url: "https://mishrashardendu22.dev/projects", icon: Folder },
-    { name: "Certification", url: "https://mishrashardendu22.dev/certificates", icon: Award },
-  ];
+  type FooterLink = { name: string; url: string; icon: typeof Folder; external?: boolean };
+  type FooterColumn = { title: string; links: FooterLink[] };
 
-  const MY_WEBSITES = [
-    { name: "Frozen UI", url: "https://shardendu.is-a.dev", icon: Package },
-    { name: "Github Backup", url: "https://github.mishrashardendu22.is-a.dev", icon: Code },
-    { name: "Personal Website", url: "https://mishrashardendu22.dev", icon: BookOpen },
-    { name: "Holdfast Design", url: "https://holdfast-design.mishrashardendu22.dev", icon: Cpu },
-    { name: "Holdfast Docs", url: "https://holdfast-docs.mishrashardendu22.dev", icon: Folder },
-  ];
+  const SITE = "https://mishrashardendu22.dev";
 
-  const SOCIAL_MEDIA = [
-    { name: "Twitter", url: "https://x.com/Shardendu_M", icon: Share2 },
-    { name: "LinkedIn", url: "https://www.linkedin.com/in/mishrashardendu22/", icon: Users },
-    { name: "YouTube", url: "https://www.youtube.com/@mishrashardendu22", icon: Play },
-    { name: "Instagram", url: "https://www.instagram.com/mishrashardendu22", icon: Camera },
-  ];
-
-  const CODING_PROFILES = [
-    { name: "LeetCode", url: "https://leetcode.com/u/MishraShardendu22/", icon: Award },
-    { name: "GitHub Main", url: "https://github.com/MishraShardendu22", icon: Code },
-    { name: "GitHub Learning", url: "https://github.com/ShardenduMishra22", icon: Folder },
-    { name: "Codeforces", url: "https://codeforces.com/profile/MishraShardendu22", icon: Terminal },
+  // Same columns and URLs as the portfolio footer (ms22 src/static/info/footer.ts).
+  const FOOTER_COLUMNS: FooterColumn[] = [
+    {
+      title: "Explore",
+      links: [
+        { name: "Projects", url: `${SITE}/projects`, icon: Folder },
+        { name: "Experience", url: `${SITE}/experiences`, icon: Briefcase },
+        { name: "Certifications", url: `${SITE}/certificates`, icon: Award },
+        { name: "Portfolio", url: SITE, icon: House },
+        { name: "All links", url: `${SITE}/links`, icon: Link },
+        { name: "RSS feed", url: `${SITE}/feed.xml`, icon: Rss },
+      ],
+    },
+    {
+      title: "Products",
+      links: [
+        { name: "Holdfast", url: "https://holdfast.mishrashardendu22.dev", icon: Shield, external: true },
+        { name: "Holdfast Docs", url: "https://holdfast-docs.mishrashardendu22.dev", icon: BookOpen, external: true },
+        { name: "Observatory UI", url: "https://holdfast-design.mishrashardendu22.dev", icon: Cpu, external: true },
+        { name: "GitHub Backup v1", url: "https://github.mishrashardendu22.is-a.dev", icon: Archive, external: true },
+        { name: "Frozen UI", url: "https://shardendu.is-a.dev", icon: Package, external: true },
+      ],
+    },
+    {
+      title: "Social",
+      links: [
+        { name: "Instagram", url: "https://www.instagram.com/shardendumishra22/", icon: Camera, external: true },
+        { name: "X", url: "https://x.com/Shardendu_M", icon: AtSign, external: true },
+        { name: "LinkedIn", url: "https://www.linkedin.com/in/mishrashardendu22/", icon: Users, external: true },
+        { name: "YouTube", url: "https://www.youtube.com/@mishrashardendu22", icon: Play, external: true },
+        { name: "Instagram (personal)", url: "https://www.instagram.com/mishrashardendu22/", icon: Camera, external: true },
+      ],
+    },
+    {
+      title: "Code & writing",
+      links: [
+        { name: "GitHub", url: "https://github.com/MishraShardendu22", icon: Code, external: true },
+        { name: "GitHub (learning)", url: "https://github.com/ShardenduMishra22", icon: Code, external: true },
+        { name: "GitLab", url: "https://gitlab.com/shardendumishra01", icon: GitBranch, external: true },
+        { name: "LeetCode", url: "https://leetcode.com/u/MishraShardendu22/", icon: Terminal, external: true },
+        { name: "Medium", url: "https://medium.com/@shardendumishra01", icon: PenLine, external: true },
+        { name: "DEV", url: "https://dev.to/mishrashardendu22", icon: Newspaper, external: true },
+        { name: "Hashnode", url: "https://hashnode.com/@mishrashardendu22", icon: Hash, external: true },
+      ],
+    },
   ];
 
   function handleScrollToTop() {
@@ -61,23 +92,23 @@
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
       <div class="space-y-8">
         <div>
-          <div class="flex items-center gap-3 mb-4">
-            <span class="text-3xl font-bold text-[#f3ebdd] font-heading">Shardendu Mishra</span>
+          <div class="flex flex-wrap items-center gap-3 mb-4">
+            <span class="text-3xl font-bold text-[#f3ebdd] font-heading">Shardendu Sankritya Mishra</span>
             <span class="text-xs px-2.5 py-0.5 rounded-full border border-[#d9a55b]/30 bg-[#d9a55b]/10 text-[#d9a55b] font-mono">
               Ecosystem
             </span>
           </div>
           <p class="text-[#b9ae9d] text-lg leading-relaxed max-w-xl">
-            Software Engineer engineering modern, high-impact systems.
+            Curious engineer. I build things, break them, and write down what I learn.
           </p>
         </div>
 
-        <div class="flex items-center gap-2 text-sm text-[#8e8374]">
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-sm text-[#8e8374]">
           <span>Made with</span>
           <Heart class="w-4 h-4 text-red-500" />
           <span>and</span>
           <Coffee class="w-4 h-4 text-[#d9a55b]" />
-          <span>by Shardendu Mishra</span>
+          <span>by Shardendu Sankritya Mishra</span>
         </div>
 
         <div class="flex flex-wrap gap-3">
@@ -96,7 +127,7 @@
         </div>
 
         <p class="text-xs text-[#8e8374]">
-          &copy; 2026 Shardendu Mishra. All rights reserved.
+          &copy; 2026 Shardendu Sankritya Mishra. All rights reserved.
         </p>
       </div>
 
@@ -118,91 +149,37 @@
       </div>
     </div>
 
-    <!-- 4-Column Links Grid -->
-    <div class="grid grid-cols-2 md:grid-cols-4 gap-12 pt-12 border-t border-[#2f2923]">
-      <!-- Quick Links -->
-      <div>
-        <h4 class="text-sm font-semibold text-[#f3ebdd] mb-6 uppercase tracking-wider font-heading">Quick Links</h4>
-        <ul class="space-y-4">
-          {#each QUICK_LINKS as link}
-            <li>
-              <a
-                href={link.url}
-                class="flex items-center gap-2.5 text-sm text-[#b9ae9d] hover:text-[#d9a55b] transition-colors duration-200 group"
-              >
-                <svelte:component this={link.icon} class="w-4 h-4 text-[#8e8374] group-hover:text-[#d9a55b] transition-colors" />
-                <span>{link.name}</span>
-              </a>
-            </li>
-          {/each}
-        </ul>
-      </div>
-
-      <!-- My Websites -->
-      <div>
-        <h4 class="text-sm font-semibold text-[#f3ebdd] mb-6 uppercase tracking-wider font-heading">My Websites</h4>
-        <ul class="space-y-4">
-          {#each MY_WEBSITES as link}
-            <li>
-              <a
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="flex items-center gap-2.5 text-sm text-[#b9ae9d] hover:text-[#d9a55b] transition-colors duration-200 group"
-              >
-                <svelte:component this={link.icon} class="w-4 h-4 text-[#8e8374] group-hover:text-[#d9a55b] transition-colors" />
-                <span>{link.name}</span>
-              </a>
-            </li>
-          {/each}
-        </ul>
-      </div>
-
-      <!-- Social Media -->
-      <div>
-        <h4 class="text-sm font-semibold text-[#f3ebdd] mb-6 uppercase tracking-wider font-heading">Social Media</h4>
-        <ul class="space-y-4">
-          {#each SOCIAL_MEDIA as link}
-            <li>
-              <a
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="flex items-center gap-2.5 text-sm text-[#b9ae9d] hover:text-[#d9a55b] transition-colors duration-200 group"
-              >
-                <svelte:component this={link.icon} class="w-4 h-4 text-[#8e8374] group-hover:text-[#d9a55b] transition-colors" />
-                <span>{link.name}</span>
-              </a>
-            </li>
-          {/each}
-        </ul>
-      </div>
-
-      <!-- Coding Profiles -->
-      <div>
-        <h4 class="text-sm font-semibold text-[#f3ebdd] mb-6 uppercase tracking-wider font-heading">Coding</h4>
-        <ul class="space-y-4">
-          {#each CODING_PROFILES as link}
-            <li>
-              <a
-                href={link.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="flex items-center gap-2.5 text-sm text-[#b9ae9d] hover:text-[#d9a55b] transition-colors duration-200 group"
-              >
-                <svelte:component this={link.icon} class="w-4 h-4 text-[#8e8374] group-hover:text-[#d9a55b] transition-colors" />
-                <span>{link.name}</span>
-              </a>
-            </li>
-          {/each}
-        </ul>
-      </div>
-    </div>
+    <!-- Link columns: Explore, Products, Social, Code & writing -->
+    <nav
+      aria-label="Footer"
+      class="grid grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-10 pt-12 border-t border-[#2f2923]"
+    >
+      {#each FOOTER_COLUMNS as column}
+        <div class="min-w-0">
+          <h4 class="text-sm font-semibold text-[#f3ebdd] mb-6 uppercase tracking-wider font-heading">{column.title}</h4>
+          <ul class="space-y-4">
+            {#each column.links as link}
+              <li>
+                <a
+                  href={link.url}
+                  target={link.external ? "_blank" : undefined}
+                  rel={link.external ? "noopener noreferrer" : undefined}
+                  class="flex items-center gap-2.5 text-sm text-[#b9ae9d] hover:text-[#d9a55b] transition-colors duration-200 group"
+                >
+                  <svelte:component this={link.icon} class="w-4 h-4 shrink-0 text-[#8e8374] group-hover:text-[#d9a55b] transition-colors" aria-hidden="true" />
+                  <span>{link.name}</span>
+                </a>
+              </li>
+            {/each}
+          </ul>
+        </div>
+      {/each}
+    </nav>
 
     <!-- Banner & Scroll To Top -->
     <div class="mt-16 pt-8 border-t border-[#2f2923] flex flex-col items-center gap-8">
       <div class="w-full flex justify-between items-center text-xs text-[#8e8374]">
-        <span>&copy; 2026 Shardendu Mishra</span>
+        <span>&copy; 2026 Shardendu Sankritya Mishra</span>
         <button
           type="button"
           on:click={handleScrollToTop}
