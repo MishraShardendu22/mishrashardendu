@@ -1,4 +1,4 @@
-# Robots.txt for Shardendu Mishra's Blog
+# Robots.txt for Shardendu Sankritya Mishra's Blog
 # https://blog.mishrashardendu22.dev
 # Max SEO & AI Agent reach - all crawlers and AI scrapers fully allowed
 

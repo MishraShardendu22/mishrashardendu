@@ -1,8 +1,8 @@
 {
   "id": "shardendu-mishra-blog",
-  "name": "Blogs By Shardendu Mishra - Tech Articles & Programming Insights",
+  "name": "Blogs By Shardendu Sankritya Mishra - Tech Articles & Programming Insights",
   "short_name": "Shardendu Blog",
-  "description": "Explore in-depth technical articles about web development, software engineering, programming best practices, and modern tech stack insights by Shardendu Mishra.",
+  "description": "Explore in-depth technical articles about web development, software engineering, programming best practices, and modern tech stack insights by Shardendu Sankritya Mishra.",
   "start_url": "/",
   "display": "standalone",
   "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
@@ -61,7 +61,7 @@
       "src": "https://res.cloudinary.com/dkxw15and/image/upload/v1770811800/image-upload-app/whgmghnkqpj32ruoupdx.webp",
       "sizes": "512x512",
       "type": "image/webp",
-      "label": "Shardendu Mishra Blog Homepage"
+      "label": "Shardendu Sankritya Mishra Blog Homepage"
     }
   ],
   "shortcuts": [
