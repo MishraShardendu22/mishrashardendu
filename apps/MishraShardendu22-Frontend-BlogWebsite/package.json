@@ -2,9 +2,9 @@
   "name": "ms22-blog",
   "version": "2.10.0",
   "private": "false",
-  "description": "Blog platform for Shardendu Mishra - Technical articles about web development, programming, and software engineering insights.",
+  "description": "Blog platform for Shardendu Sankritya Mishra - Technical articles about web development, programming, and software engineering insights.",
   "author": {
-    "name": "Shardendu Mishra",
+    "name": "Shardendu Sankritya Mishra",
     "email": "mishrashardendu22@gmail.com",
     "url": "https://github.com/MishraShardendu22"
   },
@@ -32,7 +32,7 @@
   ],
   "contributors": [
     {
-      "name": "Shardendu Mishra",
+      "name": "Shardendu Sankritya Mishra",
       "email": "mishrashardendu22@gmail.com",
       "url": "https://www.linkedin.com/in/mishrashardendu22/"
     }

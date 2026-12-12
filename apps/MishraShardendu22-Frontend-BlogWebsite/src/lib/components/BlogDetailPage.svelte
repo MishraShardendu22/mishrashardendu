@@ -75,7 +75,7 @@
           .replace(/\s+/g, ' ')
           .trim();
         const description = truncateDescription(cleanContent, 150);
-        const authorName = blog.author?.name || 'Shardendu Mishra';
+        const authorName = blog.author?.name || 'Shardendu Sankritya Mishra';
         const tags = Array.isArray(blog.tags) ? blog.tags : [];
         const keywords = tags.length > 0 
           ? `${tags.join(', ')}, programming, software development, tech article` 

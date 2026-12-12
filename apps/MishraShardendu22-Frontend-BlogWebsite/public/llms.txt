@@ -1,4 +1,4 @@
-# Shardendu Mishra — Engineering Notes & Technical Blog
+# Shardendu Sankritya Mishra — Engineering Notes & Technical Blog
 > Technical blog featuring deep-dive articles on modern full-stack web development, system architecture, Go backend engineering, reactive Svelte 5 patterns, and database internals.
 
 ## Published Articles
@@ -9,7 +9,7 @@
 - [CSS Grid vs Flexbox: When to Use Which](https://blog.mishrashardendu22.dev/read/17) — Modern layout paradigms, responsive container queries, and subgrid.
 
 ## Author & Platform Links
-- Author: Shardendu Mishra (Software Engineer)
+- Author: Shardendu Sankritya Mishra (Software Engineer)
 - Main Portfolio: https://mishrashardendu22.dev
 - YouTube: https://www.youtube.com/@mishrashardendu22
 - Systems Lab: https://github.mishrashardendu22.is-a.dev

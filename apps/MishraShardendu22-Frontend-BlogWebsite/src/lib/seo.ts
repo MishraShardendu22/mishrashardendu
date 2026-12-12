@@ -19,15 +19,15 @@ export interface SEOConfig {
 }
 
 const DEFAULT_SEO: SEOConfig = {
-  title: 'Shardendu Mishra — Engineering Notes',
+  title: 'Shardendu Sankritya Mishra — Engineering Notes',
   description:
-    'In-depth technical articles on web development, system architecture, programming best practices, and modern cloud stacks by Shardendu Mishra.',
+    'In-depth technical articles on web development, system architecture, programming best practices, and modern cloud stacks by Shardendu Sankritya Mishra.',
   keywords:
-    'Shardendu Mishra blog, technical blog, web development articles, programming tutorials, software engineering, Go programming, React tutorials, TypeScript guides, tech insights, developer blog, coding tips, IIIT Dharwad, full stack development, system design',
+    'Shardendu Sankritya Mishra blog, technical blog, web development articles, programming tutorials, software engineering, Go programming, React tutorials, TypeScript guides, tech insights, developer blog, coding tips, IIIT Dharwad, full stack development, system design',
   image: CDN_IMAGES.PROFESSIONAL,
   url: 'https://blog.mishrashardendu22.dev',
   type: 'website',
-  author: 'Shardendu Mishra',
+  author: 'Shardendu Sankritya Mishra',
 }
 
 function createFaviconLink(linkConfig: {
@@ -126,7 +126,7 @@ export function updateSEO(config: SEOConfig = {}): void {
   updateMetaTag('property', 'og:image', seo.image || '')
   updateMetaTag('property', 'og:url', seo.url || '')
   updateMetaTag('property', 'og:type', seo.type || 'website')
-  updateMetaTag('property', 'og:site_name', 'Shardendu Mishra — Engineering Notes')
+  updateMetaTag('property', 'og:site_name', 'Shardendu Sankritya Mishra — Engineering Notes')
   updateMetaTag('property', 'og:locale', 'en_US')
 
   updateMetaTag('name', 'twitter:card', 'summary_large_image')
@@ -211,7 +211,7 @@ export function generateBlogPostStructuredData(data: {
     url: data.url,
     publisher: {
       '@type': 'Person',
-      name: 'Shardendu Mishra',
+      name: 'Shardendu Sankritya Mishra',
       logo: {
         '@type': 'ImageObject',
         url: CDN_IMAGES.ICON,

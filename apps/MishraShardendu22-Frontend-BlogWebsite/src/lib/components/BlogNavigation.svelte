@@ -127,7 +127,7 @@
         <div class="flex items-center gap-3">
           <div>
             <div class="font-bold" id="mobile-nav-title">Engineering Notes</div>
-            <div class="text-xs text-muted-foreground">Shardendu Mishra</div>
+            <div class="text-xs text-muted-foreground">Shardendu Sankritya Mishra</div>
           </div>
         </div>
         <Button variant="ghost" size="sm" onclick={() => (isMobileMenuOpen = false)} aria-label="Close navigation menu">
