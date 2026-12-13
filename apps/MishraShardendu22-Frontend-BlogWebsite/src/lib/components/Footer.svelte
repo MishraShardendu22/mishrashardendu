@@ -18,7 +18,6 @@
     Archive,
     AtSign,
     Briefcase,
-    GitBranch,
     Hash,
     House,
     Link,
@@ -69,7 +68,6 @@
       links: [
         { name: "GitHub", url: "https://github.com/MishraShardendu22", icon: Code, external: true },
         { name: "GitHub (learning)", url: "https://github.com/ShardenduMishra22", icon: Code, external: true },
-        { name: "GitLab", url: "https://gitlab.com/shardendumishra01", icon: GitBranch, external: true },
         { name: "LeetCode", url: "https://leetcode.com/u/MishraShardendu22/", icon: Terminal, external: true },
         { name: "Medium", url: "https://medium.com/@mishrashardendu22", icon: PenLine, external: true },
         { name: "DEV", url: "https://dev.to/mishrashardendu22", icon: Newspaper, external: true },
