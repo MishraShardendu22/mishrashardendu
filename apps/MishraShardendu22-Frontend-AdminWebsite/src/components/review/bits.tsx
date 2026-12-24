@@ -95,7 +95,7 @@ export function Carousel({ post }: { post: ReviewPost }) {
   const [index, setIndex] = useState(0)
   const drawn = post.media.length > 0
   const count = drawn ? post.media.length : post.slides.length
-  const tall = post.format === 'Reel'
+  const tall = post.format === 'Reel' || post.format === 'Short'
   const first = post.media[0]
   const ratio = tall ? '9 / 16' : first ? `${first.width} / ${first.height}` : '4 / 5'
 

@@ -19,7 +19,7 @@ export interface ReviewDecision {
 export interface ReviewPost {
   id: string
   title: string
-  platform: 'Instagram' | 'X' | 'LinkedIn' | 'Blog'
+  platform: 'Instagram' | 'YouTube' | 'X' | 'LinkedIn' | 'Blog'
   format: string
   pillar: string
   /** YYYY-MM-DD, or empty when the post has no day yet. */

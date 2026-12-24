@@ -33,7 +33,7 @@ function weekLabel(monday: string): string {
   return `${from} – ${format(sunday, { day: 'numeric', month: 'short' })}`
 }
 
-const ORDER = ['Instagram', 'LinkedIn', 'X', 'Blog']
+const ORDER = ['YouTube', 'Instagram', 'LinkedIn', 'X', 'Blog']
 
 /** Weeks in order, Monday to Sunday, then the posts that have no day yet. */
 export function groupWeeks(posts: ReviewPost[]): ReviewWeek[] {

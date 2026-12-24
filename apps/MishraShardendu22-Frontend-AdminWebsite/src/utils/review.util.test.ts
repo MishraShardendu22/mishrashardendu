@@ -47,11 +47,12 @@ describe('weeks', () => {
       post('b', '2027-01-04'),
       post('a', '2027-01-01', { status: 'approved' }),
       post('ig', '2027-01-04', { platform: 'Instagram' }),
+      post('yt', '2027-01-04', { platform: 'YouTube' }),
     ])
     expect(weeks.map((week) => week.key)).toEqual(['2026-12-28', '2027-01-04', NO_DATE])
     expect(weeks.map((week) => week.label)).toEqual(['28 Dec – 3 Jan', '4 – 10 Jan', 'Spare posts'])
-    expect(weeks.map((week) => week.waiting)).toEqual([0, 2, 1])
-    expect(weeks[1].posts.map((p) => p.id)).toEqual(['ig', 'b'])
+    expect(weeks.map((week) => week.waiting)).toEqual([0, 3, 1])
+    expect(weeks[1].posts.map((p) => p.id)).toEqual(['yt', 'ig', 'b'])
     expect(groupDays(weeks[1].posts)).toHaveLength(1)
   })
 

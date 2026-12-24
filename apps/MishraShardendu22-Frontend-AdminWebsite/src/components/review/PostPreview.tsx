@@ -64,6 +64,48 @@ function InstagramPreview({ post, expanded }: PreviewProps) {
   )
 }
 
+/** The first line of a YouTube post is the title, the rest is the description. A long video comes in short pieces. */
+function YouTubePreview({ post, expanded }: PreviewProps) {
+  const [open, setOpen] = useState(!!expanded)
+  const [title, ...rest] = post.parts.join('\n\n').split('\n')
+  const description = rest.join('\n').trim()
+  const cut = !open && description.length > 160
+  return (
+    <article className="overflow-hidden rounded-lg border border-neutral-800 bg-[#0f0f0f] text-sm text-[#f1f1f1]">
+      <Carousel post={post} />
+      <div className="px-4 pb-4 pt-3">
+        {post.format !== 'Short' && post.media.length > 1 && (
+          <p className="pb-2 text-xs text-neutral-400">
+            The video is cut into {post.media.length} parts here. On YouTube it is one video.
+          </p>
+        )}
+        <h3 className="text-lg! font-semibold leading-snug">{title || post.title}</h3>
+        <p className="mt-2 flex items-center gap-2">
+          <Avatar className="h-8 w-8" />
+          <span className="font-medium">{OWNER.name}</span>
+        </p>
+        {description && (
+          <p className="mt-3 rounded-lg bg-white/10 px-3 py-2.5 leading-[1.45]">
+            <RichText
+              text={cut ? `${description.slice(0, 160).trimEnd()}…` : description}
+              linkClass="text-[#3ea6ff]"
+            />
+            {cut && (
+              <button
+                type="button"
+                onClick={() => setOpen(true)}
+                className="ml-1 inline min-h-0! p-0! text-[length:inherit]! font-semibold"
+              >
+                more
+              </button>
+            )}
+          </p>
+        )}
+      </div>
+    </article>
+  )
+}
+
 function XPreview({ post }: PreviewProps) {
   return (
     <article className="overflow-hidden rounded-2xl border border-neutral-800 bg-black px-4 pb-1 pt-3 text-[15px] leading-[1.35] text-[#e7e9ea]">
@@ -254,6 +296,7 @@ function BlogPreview({ post, expanded }: PreviewProps) {
 
 const PREVIEWS = {
   Instagram: InstagramPreview,
+  YouTube: YouTubePreview,
   X: XPreview,
   LinkedIn: LinkedInPreview,
   Blog: BlogPreview,

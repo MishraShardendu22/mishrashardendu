@@ -17,7 +17,7 @@ import {
   NO_DATE,
 } from '../utils/review.util'
 
-const PLATFORMS = ['Instagram', 'X', 'LinkedIn', 'Blog'] as const
+const PLATFORMS = ['Instagram', 'YouTube', 'X', 'LinkedIn', 'Blog'] as const
 const SHOW: { value: ReviewStatus | 'all'; label: string }[] = [
   { value: 'all', label: 'All' },
   { value: 'pending', label: 'To check' },
