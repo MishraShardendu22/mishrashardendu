@@ -1,4 +1,3 @@
-import type { ReviewDecision, ReviewPost } from '../types/review'
 import type {
   ApiResponse,
   AuthRequest,
@@ -348,26 +347,3 @@ export type { Blog, BlogComment, BlogResponse, BlogsResponse, CommentsResponse }
 // =============================================================================
 // CONTENT REVIEW API
 // =============================================================================
-
-/** Drafts are private: only the signed-in list reveals these addresses. */
-export const mediaURL = (hash: string) => `${api.defaults.baseURL}/review/media/${hash}`
-
-export const reviewAPI = {
-  getPosts: async (): Promise<ReviewPost[]> => {
-    const response = await api.get('/review/posts')
-    return response.data.data.posts
-  },
-
-  decide: async (
-    post: ReviewPost,
-    status: ReviewPost['status'],
-    comment: string
-  ): Promise<ReviewDecision> => {
-    const response = await api.put(`/review/posts/${post.id}/decision`, {
-      status,
-      comment,
-      revision: post.revision,
-    })
-    return response.data.data
-  },
-}

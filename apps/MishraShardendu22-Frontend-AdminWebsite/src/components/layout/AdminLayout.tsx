@@ -19,7 +19,7 @@ import { Button } from '../ui/button'
 
 const navigation = [
   { name: 'Dashboard', href: '/admin/dashboard', icon: LayoutDashboard },
-  { name: 'Content', href: '/admin/content', icon: GalleryVerticalEnd },
+  { name: 'Content', href: 'https://mishrashardendu22.dev/review', icon: GalleryVerticalEnd },
   { name: 'Profile', href: '/admin/profile', icon: User },
 
   { name: 'Skills', href: '/admin/skills', icon: Settings },

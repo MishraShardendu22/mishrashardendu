@@ -16,7 +16,6 @@ const ExperiencesPage = lazy(() => import('./pages/experiences'))
 const VolunteerPage = lazy(() => import('./pages/volunteer'))
 const CertificationsPage = lazy(() => import('./pages/certifications'))
 const KanbanPage = lazy(() => import('./pages/kanban'))
-const ContentPage = lazy(() => import('./pages/content'))
 const BlogReorderPage = lazy(() => import('./pages/blogReorder'))
 const EditProjectPage = lazy(() => import('./pages/edit-project'))
 const EditCertificationPage = lazy(() => import('./pages/edit-certification'))
@@ -42,7 +41,6 @@ const routeSEOMap: Record<string, keyof typeof pageSEO> = {
   '/certifications': 'certifications',
   '/kanban': 'kanban',
   '/blogs/reorder': 'blogReorder',
-  '/admin/content': 'content',
 }
 
 // Protected route definitions
@@ -63,7 +61,6 @@ const protectedRoutes: RouteConfig[] = [
   { path: '/admin/certifications', Page: CertificationsPage },
   { path: '/admin/kanban', Page: KanbanPage },
   { path: '/admin/blogs/reorder', Page: BlogReorderPage },
-  { path: '/admin/content', Page: ContentPage },
   { path: '/admin/projects/new', Page: EditProjectPage },
   { path: '/admin/projects/edit/:id', Page: EditProjectPage, hasIdParam: true },
   { path: '/admin/certifications/new', Page: EditCertificationPage },
