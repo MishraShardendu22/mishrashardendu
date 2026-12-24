@@ -83,7 +83,7 @@ const responseInterceptor = async (error: AxiosError) => {
       const isAdminPage =
         window.location.pathname.startsWith('/admin') && window.location.pathname !== '/admin/login'
       if (isAdminPage) {
-        window.location.href = '/'
+        window.location.href = `/admin/login?next=${encodeURIComponent(window.location.pathname)}`
       }
     }
   }

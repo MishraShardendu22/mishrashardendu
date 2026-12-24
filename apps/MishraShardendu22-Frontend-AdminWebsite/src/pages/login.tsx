@@ -8,6 +8,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../co
 import { Input } from '../components/ui/input'
 import { Label } from '../components/ui/label'
 import { useAuth } from '../hooks/use-auth'
+import { safeNext } from '../utils/review.util'
 
 export default function LoginPage() {
   const [email, setEmail] = useState('')
@@ -29,7 +30,7 @@ export default function LoginPage() {
 
       if (result.success) {
         toast.success('Login successful!')
-        setTimeout(() => route('/admin/dashboard'), 500)
+        setTimeout(() => route(safeNext(window.location.search)), 500)
       } else {
         setError(result.error || 'Login failed')
         toast.error(result.error || 'Login failed')

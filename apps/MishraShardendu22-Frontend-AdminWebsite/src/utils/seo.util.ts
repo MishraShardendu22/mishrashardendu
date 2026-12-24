@@ -167,6 +167,11 @@ export const pageSEO = {
     title: 'Kanban Board | Admin - Shardendu Mishra',
     description: 'Task management and project tracking using Kanban methodology.',
   },
+  content: {
+    title: 'Content Review | Admin - Shardendu Mishra',
+    description:
+      'See every planned post as it will look, then approve it, refuse it or ask for a change.',
+  },
   blogReorder: {
     title: 'Blog Reorder | Admin - Shardendu Mishra',
     description: 'Reorder and organize blog posts for better content presentation.',

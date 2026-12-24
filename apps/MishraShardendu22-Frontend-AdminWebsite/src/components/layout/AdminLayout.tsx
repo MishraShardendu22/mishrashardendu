@@ -3,6 +3,7 @@ import {
   Book,
   Briefcase,
   FolderKanban,
+  GalleryVerticalEnd,
   GraduationCap,
   LayoutDashboard,
   Menu,
@@ -18,6 +19,7 @@ import { Button } from '../ui/button'
 
 const navigation = [
   { name: 'Dashboard', href: '/admin/dashboard', icon: LayoutDashboard },
+  { name: 'Content', href: '/admin/content', icon: GalleryVerticalEnd },
   { name: 'Profile', href: '/admin/profile', icon: User },
 
   { name: 'Skills', href: '/admin/skills', icon: Settings },
@@ -45,7 +47,7 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
 
   useEffect(() => {
     if (!isLoading && !isAuthenticated) {
-      route('/admin/login')
+      route(`/admin/login?next=${encodeURIComponent(window.location.pathname)}`)
     }
   }, [isAuthenticated, isLoading])
 
@@ -76,7 +78,7 @@ export default function AdminLayout({ children }: AdminLayoutProps) {
   }
 
   return (
-    <div className="relative min-h-screen flex flex-col bg-background text-foreground overflow-hidden">
+    <div className="relative min-h-screen flex flex-col bg-background text-foreground overflow-clip">
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute -top-32 left-1/2 h-72 w-72 -translate-x-1/2 rounded-full bg-primary/20 blur-3xl" />
         <div className="absolute top-24 right-[-8%] h-80 w-80 rounded-full bg-accent/20 blur-3xl" />
